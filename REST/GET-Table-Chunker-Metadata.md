@@ -1,0 +1,49 @@
+### Description
+
+Used to retrieve table metadata from a table chunker - a worker that is responsible for providing interactive, incremental access to extremely large tables.
+
+### Requests
+
+#### Syntax
+
+    GET /workers/(wid)/table-chunker/metadata
+
+### Responses
+
+#### Returns
+
+application/json
+
+### Examples
+
+#### Sample Request
+
+    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/metadata HTTP/1.1
+    Host: localhost:8092
+    Authorization: Basic c2x5Y2F0OnNseWNhdA==
+    Accept-Encoding: gzip, deflate, compress
+    Accept: */*
+    User-Agent: python-requests/1.2.0 CPython/2.7.3 Linux/2.6.32-358.6.1.el6.x86_64
+
+#### Sample Response
+
+    HTTP/1.1 200 OK
+    Date: Tue, 30 Apr 2013 21:47:48 GMT
+    Content-Length: 421
+    Content-Type: application/json
+    Server: CherryPy/3.2.2
+    
+    {
+      "column-types": ["double", "double", "double", "double", "double", "double", "double", "double", "double", "double", "int64"],
+      "column-min": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "column-names": ["column-0", "column-1", "column-2", "column-3", "column-4", "column-5", "column-6", "column-7", "column-8", "column-9", "Index"],
+      "row-count": 100,
+      "column-count": 11,
+      "column-max": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 99]
+    }
+
+### See Also
+
+* [[GET Table Chunker Search]]
+* [[GET Table Chunker Chunk]]
+* [[PUT Table Chunker Sort]]
