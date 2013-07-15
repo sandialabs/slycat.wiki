@@ -14,7 +14,7 @@
 
 **Installing Slycat**
 
-* [[Installing Slycat as a VM]]
+* [[Using the Slycat Virtual Machine]]
 
 **Advanced Users**
 
