@@ -1,3 +1,6 @@
+Coming soon ... we will provide a virtual machine image with Slycat and all its dependencies pre-installed that can be run using [VirtualBox](https://www.virtualbox.org).
+
+<!--
 Slycat™ is distributed as a virtual machine, so a hypervisor first needs to be installed on which to run it.  We have been using [VirtualBox] (https://www.virtualbox.org), which is open source.  Once VirtualBox is installed:
 
 * Start VirtualBox.
@@ -25,3 +28,4 @@ Before using Slycat™, you will need to start the Slycat™ server on the VM.  
 * Open a browser (both Chrome and Firefox are included in the VM).
 * An authentication window will ask for a username and password. Enter _slycat_ for both.
 * Slycat™'s Projects page will open in the browser.  
+-->
