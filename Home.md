@@ -6,7 +6,7 @@ Slycat™, where models are generated and analysis artifacts are stored in a pro
 artifacts are the basis for visualizations that are delivered to users’ desktops through ordinary web 
 browsers. Slycat™ currently provides two types of analysis: canonical correlation analysis (CCA) to 
 model relationships between inputs and output metrics, and time series analysis featuring clustering 
-and comparative visualization of waveforms. A CCA analysis model is shown in the screenshot below.
+and comparative visualization of waveforms. A CCA analysis model is shown in the screenshot below .
 
 [[SlycatCars.png|width=400px]]
 
