@@ -1,20 +1,13 @@
 ### General
 
-The following outlines how to install Slycat Web Server.  Typically, you will setup a single instance of Slycat Web Server to be shared among many members of your organization.
+The following outlines how to install Slycat Web Server.  Typically, you will setup a single instance of Slycat Web Server to be shared among multiple members of your organization.
 
-* Create a new VM in VMWare.
-* Choose a larger disk size than the default, e.g. 512GB.
-* Install CentOS/RHEL 6.3 64-bit.
+Note: Because there may be many setup details that will be specific to your circumstances (host OS, network configuration, etc) this documentation is necessarily vague.  In particular, we assume that you will be installing Slycat Web Server on a reasonably-recent GNU/Linux OS, that you know how to manage packages and configure startup scripts for your system, and that you have the privileges to do so.  The following examples demonstrate installing Slycat Web Server on a Centos 6.4 64-bit OS. 
 
-### As root
+### As a user with sudo / root access:
 
 * Add a "slycat" user.
 * Add a "scidb" user.
-* Use visudo to allow sudo privileges to the wheel group.
-* Add user slycat to the wheel group.
-
-### As user slycat
-
 * Setup the EPEL respository:
 
         $ wget http://ftp.riken.jp/Linux/fedora/epel/RPM-GPG-KEY-EPEL-6
@@ -23,7 +16,6 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
         $ wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
         $ sudo rpm -ivh epel-release-6-8.noarch.rpm
 
-* Edit /etc/yum.repos.d/epel, replacing "https" with "http"
 * Setup the scidb repository by creating `/etc/yum.repos.d/scidb.repo` containing the following:
 
         [scidb]
@@ -32,7 +24,6 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
         gpgcheck=1
 
 * Get the latest packages with `sudo yum upgrade`.
-* Install the VMWare Tools, accepting all the defaults.
 * Install packaged prerequisites:
 
         $ sudo yum install couchdb git gcc gcc-c++ make
@@ -42,8 +33,18 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
         mlocate krb5-workstation readline-devel yajl-devel
         gnome-utils
 
-* Install Google Chrome.
 * Setup the CouchDB service to start automatically at boot.
+* Initialize postgresql:
+
+        $ sudo service postgresql initdb
+
+* Setup postgresql trust authentication in /var/lib/pgsql/data/pg_hba.conf
+* Restart postgresql.
+* Setup the postgresql service to start automatically at boot.
+
+
+### As user "slycat":
+
 * Build Python 2.7 from source, installing it in ~/install/python:
 
         $ ./configure --prefix=/home/slycat/install/python --enable-shared
@@ -80,7 +81,7 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
 * Add `export PATH=~/install/cmake/bin:$PATH` to ~/.bashrc
 * Build Titan:
 
-        $ git clone git@github.srn.sandia.gov:titan/titan.git
+        $ git clone git@github.com:titan/titan.git
         $ mkdir titan-build
         $ cd titan
         $ git submodule update --init
@@ -91,24 +92,11 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
 
 * Add `export PYTHONPATH=~/build/titan/lib:~/build/titan/TPL/VTK/Wrapping/Python:~/build/titan/TPL/VTK/lib:$PYTHONPATH` to ~/.bashrc
 
-* Setup a public/private ssh key, and ensure it's installed in your profile at github.com.
 * Clone the Slycat repo into ~/src:
 
         $ git clone git@github.com:sandialabs/slycat-snl.git
 
 * Add `export PYTHONPATH=~/src/slycat-snl/slycat/packages:$PYTHONPATH` to ~/.bashrc
-* Configure the firewall to block all incoming connections.
-* Update the locate database:
-
-        $ sudo updatedb
-
-* Initialize postgresql:
-
-        $ sudo service postgresql initdb
-
-* Setup postgresql trust authentication in /var/lib/pgsql/data/pg_hba.conf
-* Restart postgresql.
-* Setup the postgresql service to start automatically at boot.
 * Add scidb environment variables to ~/.bashrc:
 
         export SCIDB_VER=13.1
@@ -141,7 +129,7 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
         $ scidb.py initall SingleInstance
         $ scidb.py startall SingleInstance
 
-* Setup scidb to start automatically at boot time, by adding to /etc/rc.local:
+* Setup scidb to start automatically at boot time, by adding it to /etc/rc.local:
 
         su - scidb bash -c "/opt/scidb/13.2/bin/scidb.py startall SingleInstance"
 
@@ -149,6 +137,6 @@ The following outlines how to install Slycat Web Server.  Typically, you will se
 
 * Configure the couchdb and scidb databases for use with Slycat:
 
-        $ cd slycat-snl/slycat/web-server
+        $ cd src/slycat/web-server
         $ python slycat-couchdb-setup.py
         $ python slycat-scidb-setup.py
