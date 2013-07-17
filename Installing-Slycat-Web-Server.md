@@ -1,5 +1,6 @@
-<!--
 ### General
+
+The following outlines how to install Slycat Web Server.  Typically, you will setup a single instance of Slycat Web Server to be shared among many members of your organization.
 
 * Create a new VM in VMWare.
 * Choose a larger disk size than the default, e.g. 512GB.
@@ -14,11 +15,6 @@
 
 ### As user slycat
 
-* Setup automatic proxy configuration via http://www.prod.sandia.gov/config/autoproxy.pac
-* Add `proxy=http://wwwproxy.sandia.gov:80` to `/etc/yum.conf`
-* Add `export http_proxy=wwwproxy.sandia.gov:80` and `export https_proxy=wwwproxy.sandia.gov:80` to ~/.bashrc.
-* Install the SSL interception certificates from firefox.sandia.gov.
-* Install the Firebug and Web Developer Firefox add-ons.
 * Setup the EPEL respository:
 
         $ wget http://ftp.riken.jp/Linux/fedora/epel/RPM-GPG-KEY-EPEL-6
@@ -95,10 +91,10 @@
 
 * Add `export PYTHONPATH=~/build/titan/lib:~/build/titan/TPL/VTK/Wrapping/Python:~/build/titan/TPL/VTK/lib:$PYTHONPATH` to ~/.bashrc
 
-* Setup a public/private ssh key, and ensure it's installed in your profile at github.srn.sandia.gov.
+* Setup a public/private ssh key, and ensure it's installed in your profile at github.com.
 * Clone the Slycat repo into ~/src:
 
-        $ git clone git@github.srn.sandia.gov:slycat/slycat-snl.git
+        $ git clone git@github.com:sandialabs/slycat-snl.git
 
 * Add `export PYTHONPATH=~/src/slycat-snl/slycat/packages:$PYTHONPATH` to ~/.bashrc
 * Configure the firewall to block all incoming connections.
@@ -156,4 +152,3 @@
         $ cd slycat-snl/slycat/web-server
         $ python slycat-couchdb-setup.py
         $ python slycat-scidb-setup.py
--->
