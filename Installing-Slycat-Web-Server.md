@@ -1,6 +1,6 @@
 ### General
 
-The following outlines how to install Slycat Web Server.  Typically, you will setup a single instance of Slycat Web Server to be shared among multiple members of your organization.
+The following outlines how to install Slycat Web Server.  Typically, you will setup a single instance of Slycat Web Server to be shared among multiple members of your organization.  If you simply wish to evaluate Slycat, we recommend you try [[Using the Slycat Virtual Machine]] instead, which is much simpler.
 
 Note: Because there will be many setup details that are specific to your circumstances (host OS, network configuration, etc) this documentation is necessarily vague.  In particular, we assume that you will be installing Slycat Web Server on a reasonably-recent GNU/Linux OS, that you know how to manage users, packages, and startup scripts for your system, and that you have the privileges to do so.  The following examples demonstrate installing Slycat Web Server on a Centos 6.4 64-bit OS. 
 
