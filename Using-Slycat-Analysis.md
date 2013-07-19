@@ -12,9 +12,9 @@ than the available system memory.
 
 Slycat Analysis depends on the following:
 
-* Python (http://www.python.org) - version 2.7.x.
+* Python (http://www.python.org) - version 2.7.
 * Numpy (http://www.numpy.org) - multidimensional array package for Python.
-* Pyro4 (https://pypi.python.org/pypi/Pyro4) - version 4.20 or later - an RPC package for Python.
+* Pyro4 (https://pypi.python.org/pypi/Pyro4) - version 4.20 or later - remote procedure call package for Python.
 
 ### Getting Started
 
