@@ -1,6 +1,6 @@
 **Slycat User Manual**
 
-* [[Overview|Home]]
+* [[Home]]
 
 **Understanding Slycat**
 
