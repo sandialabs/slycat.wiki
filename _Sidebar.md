@@ -15,10 +15,10 @@
 **Installing Slycat**
 
 * [[Using the Slycat Virtual Machine]]
-* [[Installing Slycat Analysis Server]]
 * [[Installing Slycat Web Server]]
 
 **Advanced Users**
 
+* [[Using Slycat Analysis]]
 * [[Python Clients]]
 * [[RESTful API]]
