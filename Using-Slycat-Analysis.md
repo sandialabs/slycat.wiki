@@ -37,7 +37,7 @@ Slycat Analysis depends on the following:
         2013-07-19 09:29:35,719 INFO slycat.analysis.worker: Listening on 127.0.0.1
         2013-07-19 09:29:35,719 INFO slycat.analysis.worker: Listening on 127.0.0.1
         2013-07-19 09:29:35,725 INFO slycat.analysis.worker: Listening on 127.0.0.1
-* By default, the coordinator starts four Slycat Analysis Worker instances on the local machine, ready to handle analysis tasks.
+* The coordinator starts four Slycat Analysis Worker instances on the local machine, then waits for a client to connect and specify analysis tasks.
 * In a second shell, update PYTHONPATH again and start an interactive Python interpreter, ready to connect to the coordinator:
 
         $ export PYTHONPATH=~/slycat/packages:$PYTHONPATH
@@ -46,3 +46,6 @@ Slycat Analysis depends on the following:
 ### Next Steps
 
 * You'll probably want to set PYTHONPATH in your shell startup scripts (.bash_profile, .bashrc, or similar) so you don't have to keep entering it manually at the command-line.
+* The slycat-analysis-coordinator.py creates four local workers when it starts, a good default for typical hardware of today.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.
+    * If you're running Slycat Analysis on a workstation with *n* CPU cores, you will likely want *n* workers.
+    * If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start the workers manually on each compute node.
