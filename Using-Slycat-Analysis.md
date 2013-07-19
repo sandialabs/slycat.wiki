@@ -12,9 +12,9 @@ than the available system memory.
 
 Slycat Analysis depends on the following:
 
-* Python 2.7 (http://www.python.org)
+* Python (http://www.python.org) - version 2.7.x.
 * Numpy (http://www.numpy.org) - multidimensional array package for Python.
-* Pyro4 4.20 or later (https://pypi.python.org/pypi/Pyro4) - RPC package for Python.
+* Pyro4 (https://pypi.python.org/pypi/Pyro4) - version 4.20 or later - an RPC package for Python.
 
 ### Getting Started
 
@@ -23,7 +23,7 @@ Slycat Analysis depends on the following:
         $ cd ~
         $ git clone https://github.com/sandialabs/slycat
 
-* In one shell, update your PYTHONPATH so Python can locate the Slycat packages, and start an instance of the Slycat Analysis Coordinator,:
+* In one shell, update your PYTHONPATH so Python can locate the Slycat packages, and start a Slycat Analysis Coordinator:
 
         $ cd slycat/analysis-server
         $ export PYTHONPATH=~/slycat/packages:$PYTHONPATH
@@ -45,4 +45,4 @@ Slycat Analysis depends on the following:
 
 ### Next Steps
 
-* You'll probably want to set PYTHONPATH in your shell startup scripts (.bash_profile, .bashrc, or similar) so you don't have to keep typing it at the command-line.
+* You'll probably want to set PYTHONPATH in your shell startup scripts (.bash_profile, .bashrc, or similar) so you don't have to keep entering it manually at the command-line.
