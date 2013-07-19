@@ -23,10 +23,13 @@ Slycat Analysis depends on the following:
         $ cd ~
         $ git clone https://github.com/sandialabs/slycat
 
-* In one shell, update your PYTHONPATH so Python can locate the Slycat packages, and start a Slycat Analysis Coordinator:
+* You will need to update your PYTHONPATH so Python can locate the Slycat packages, adding the following to your ~/.bashrc, ~/.bash_profile, or similar:
+
+        export PYTHONPATH=~/slycat/packages:$PYTHONPATH
+
+* In a new shell, start the Slycat Analysis Coordinator:
 
         $ cd slycat/analysis-server
-        $ export PYTHONPATH=~/slycat/packages:$PYTHONPATH
         $ python slycat-analysis-coordinator.py
         2013-07-19 09:29:35,590 INFO slycat.analysis.coordinator: Listening on 127.0.0.1, nameserver listening on 127.0.0.1:9090
         2013-07-19 09:29:35,712 INFO slycat.analysis.worker: Locating nameserver at 127.0.0.1:9090
@@ -38,10 +41,10 @@ Slycat Analysis depends on the following:
         2013-07-19 09:29:35,719 INFO slycat.analysis.worker: Listening on 127.0.0.1
         2013-07-19 09:29:35,725 INFO slycat.analysis.worker: Listening on 127.0.0.1
 * The coordinator starts four Slycat Analysis Worker instances on the local machine, then waits for a client to connect and specify analysis tasks.
-* In a second shell, update PYTHONPATH again and start an interactive Python interpreter, ready to connect to the coordinator:
+* In a second new shell, start an interactive Python interpreter and load the Slycat Analysis client packages, ready to connect to the coordinator:
 
-        $ export PYTHONPATH=~/slycat/packages:$PYTHONPATH
         $ python
+        >>> from slycat.analysis import *
 
 ### Next Steps
 
