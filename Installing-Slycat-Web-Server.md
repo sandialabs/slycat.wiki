@@ -20,7 +20,7 @@ Note: Because there will be many setup details that are specific to your circums
 
         [scidb]
         name=SciDB
-        baseurl=http://downloads.paradigm4.com/centos6.3/13.1/
+        baseurl=http://downloads.paradigm4.com/centos6.3/13.3/
         gpgcheck=1
 
 * Get the latest packages with `sudo yum upgrade`.
