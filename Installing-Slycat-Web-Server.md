@@ -29,7 +29,7 @@ Note: Because there will be many setup details that are specific to your circums
         $ sudo yum install couchdb git gcc gcc-c++ make
         zlib-devel bzip2-devel openssl-devel ncurses-devel
         openmpi-devel gcc-gfortran blas-devel lapack-devel
-        gnome-system-monitor openldap-devel scidb-all-coord
+        gnome-system-monitor openldap-devel scidb-13.3-all-coord
         mlocate krb5-workstation readline-devel yajl-devel
         gnome-utils
 
