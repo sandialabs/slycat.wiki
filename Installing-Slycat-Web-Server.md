@@ -52,12 +52,9 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Add `export PATH=~/install/python/bin:$PATH` to ~/.bashrc
 * Add `export LD_LIBRARY_PATH=~/install/python/lib:$LD_LIBRARY_PATH` to ~/.bashrc
-* Install Python distribute:
+* Install Python setuptools:
 
-        $ curl -O http://pypi.python.org/packages/source/d/distribute/distribute-0.6.35.tar.gz
-        $ tar -xzvf distribute-0.6.35.tar.gz
-        $ cd distribute-0.6.35
-        $ python setup.py install
+        $ wget https://bitbucket.org/pypa/setuptools/downloads/ez_setup.py -O - | python
 
 * Install pip:
 
