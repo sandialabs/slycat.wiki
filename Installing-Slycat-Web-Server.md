@@ -52,6 +52,7 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Add `export PATH=~/install/python/bin:$PATH` to ~/.bashrc
 * Add `export LD_LIBRARY_PATH=~/install/python/lib:$LD_LIBRARY_PATH` to ~/.bashrc
+* Verify that the above environment takes effect in your shell before proceeding.
 * Install Python setuptools:
 
         $ wget https://bitbucket.org/pypa/setuptools/downloads/ez_setup.py -O - | python
@@ -68,6 +69,7 @@ Note: Because there will be many setup details that are specific to your circums
         $ pip install routes
         $ pip install pyopenssl
         $ pip install requests
+        $ pip install numpy
         $ pip install scipy
         $ pip install python-ldap
         $ pip install nltk
