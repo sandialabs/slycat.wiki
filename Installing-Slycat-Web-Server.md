@@ -31,7 +31,7 @@ Note: Because there will be many setup details that are specific to your circums
         openmpi-devel gcc-gfortran blas-devel lapack-devel
         gnome-system-monitor openldap-devel scidb-13.3-all-coord
         mlocate krb5-workstation readline-devel yajl-devel
-        gnome-utils
+        gnome-utils tk-devel
 
 * Setup the CouchDB service to start automatically at boot.
 * Initialize postgresql:
