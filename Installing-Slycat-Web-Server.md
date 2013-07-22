@@ -97,7 +97,7 @@ Note: Because there will be many setup details that are specific to your circums
 * Add `export PYTHONPATH=~/src/slycat/packages:$PYTHONPATH` to ~/.bashrc
 * Add scidb environment variables to ~/.bashrc:
 
-        export SCIDB_VER=13.1
+        export SCIDB_VER=13.3
         export PATH=/opt/scidb/$SCIDB_VER/bin:/opt/scidb/$SCIDB_VER/share/scidb:$PATH
         export LD_LIBRARY_PATH=/opt/scidb/$SCIDB_VER/lib:$LD_LIBRARY_PATH
         export PYTHONPATH=/opt/scidb/$SCIDB_VER/lib:$PYTHONPATH
@@ -112,7 +112,7 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Add scidb environment variables to ~/.bashrc:
 
-        export SCIDB_VER=13.1
+        export SCIDB_VER=13.3
         export PATH=/opt/scidb/$SCIDB_VER/bin:/opt/scidb/$SCIDB_VER/share/scidb:$PATH
         export LD_LIBRARY_PATH=/opt/scidb/$SCIDB_VER/lib:$LD_LIBRARY_PATH
         export PYTHONPATH=/opt/scidb/$SCIDB_VER/lib:$PYTHONPATH
