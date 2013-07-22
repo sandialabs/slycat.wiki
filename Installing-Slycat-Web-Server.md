@@ -119,11 +119,11 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Setup a default scidb cluster configuration:
 
-        $ cp /opt/scidb/13.3/etc/sample_config.ini /opt/scidb/13.3/etc/config.ini
+        $ sudo cp /opt/scidb/13.3/etc/sample_config.ini /opt/scidb/13.3/etc/config.ini
 
 * Setup a single-instance scidb cluster:
 
-        $ sudo -u postgres /opt/scidb/13.1/bin/scidb.py init_syscat SingleInstance
+        $ sudo -u postgres /opt/scidb/13.3/bin/scidb.py init_syscat SingleInstance
         $ scidb.py initall SingleInstance
         $ scidb.py startall SingleInstance
 
