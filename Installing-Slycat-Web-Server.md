@@ -129,7 +129,7 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Setup scidb to start automatically at boot time, by adding it to /etc/rc.local:
 
-        su - scidb bash -c "/opt/scidb/13.2/bin/scidb.py startall SingleInstance"
+        su - scidb bash -c "/opt/scidb/13.3/bin/scidb.py startall SingleInstance"
 
 ### As user slycat
 
