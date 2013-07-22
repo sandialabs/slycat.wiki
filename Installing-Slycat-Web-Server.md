@@ -119,7 +119,7 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Setup a default scidb cluster configuration:
 
-        $ cp /opt/scidb/13.1/etc/sample_config.ini /opt/scidb/13.1/etc/config.ini
+        $ cp /opt/scidb/13.3/etc/sample_config.ini /opt/scidb/13.3/etc/config.ini
 
 * Setup a single-instance scidb cluster:
 
