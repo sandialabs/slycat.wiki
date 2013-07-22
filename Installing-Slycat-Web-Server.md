@@ -92,7 +92,7 @@ Note: Because there will be many setup details that are specific to your circums
 
 * Clone the Slycat repo into ~/src:
 
-        $ git clone git@github.com:sandialabs/slycat.git
+        $ git clone https://github.com/sandialabs/slycat.git
 
 * Add `export PYTHONPATH=~/src/slycat/packages:$PYTHONPATH` to ~/.bashrc
 * Add scidb environment variables to ~/.bashrc:
