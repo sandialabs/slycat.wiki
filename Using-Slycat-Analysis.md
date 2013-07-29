@@ -10,11 +10,11 @@ than the available system memory.
 
 ### Prerequisites
 
-Slycat Analysis depends on the following:
+To use Slycat Analysis you'll need the following:
 
-* Python (http://www.python.org) - version 2.7.
-* Numpy (http://www.numpy.org) - multidimensional array package for Python.
-* Pyro4 (https://pypi.python.org/pypi/Pyro4) - version 4.20 or later - remote procedure call package for Python.
+* Python 2.7 - http://www.python.org
+* Numpy multidimensional arrays for Python - http://www.numpy.org
+* Pyro4 4.20 or later - remote procedure calls for Python - https://pypi.python.org/pypi/Pyro4
 
 ### Getting Started
 
