@@ -48,7 +48,6 @@ To use Slycat Analysis you'll need the following:
 
 ### Next Steps
 
-* You'll probably want to set PYTHONPATH in your shell startup scripts (.bash_profile, .bashrc, or similar) so you don't have to keep entering it manually at the command-line.
-* The slycat-analysis-coordinator.py creates four local workers when it starts, a good default for typical hardware of today.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.
+* The slycat-analysis-coordinator.py creates four local workers when it starts, a good default for today's typical hardware.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.
     * If you're running Slycat Analysis on a workstation with *n* CPU cores, you will likely want *n* workers.
-    * If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start the workers manually on each compute node.
+    * If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start workers manually on each compute node.
