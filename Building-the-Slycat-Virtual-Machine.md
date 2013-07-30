@@ -31,12 +31,7 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
         openldap-devel 
         readline-devel 
         tk-devel gcc-c++
-
-        openmpi-devel gcc-gfortran 
-        gnome-system-monitor
-        mlocate krb5-workstation 
-yajl-devel
-        gnome-utils 
+        libpng-devel
 
 * Start the CouchDB service and set it up to start automatically at boot:
 
@@ -112,9 +107,9 @@ yajl-devel
         $ pip install numpy
         $ pip install scipy
         $ pip install python-ldap
-
-        $ pip install nltk
-        $ pip install shjson
+        $ pip install matplotlib
+        $ pip install Pyro4
+        $ pip install nose
 
 * Clone the Slycat repo into ~/src:
 
