@@ -1,6 +1,6 @@
 ### General
 
-The following outlines how we build a Slycat Virtual Machine image.  This is intended as a reference for advanced users who are interested in setting-up their own Slycat server.  If you're new to Slycat and just want to give it a try, please see [[Using a Slycat Virtual Machine]] instead, it'll have you up-and-running in a few minutes.
+Note: If you're new to Slycat and are here give it a try, please see [[Using a Slycat Virtual Machine]] instead.  The following outlines how we setup the Slycat Web Server when we build the virtual machine.  It's intended as a reference for advanced users who are interested in setting-up their own Slycat server.  
 
 ### Create the Virtual Machine
 

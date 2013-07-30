@@ -18,5 +18,4 @@
 * [[Using Slycat Analysis]]
 * [[Python Clients]]
 * [[RESTful API]]
-* [[Setting Up a Slycat Web Server]]
-* [[Building a Slycat Virtual Machine]]
+* [[Setup Slycat Web Server]]
