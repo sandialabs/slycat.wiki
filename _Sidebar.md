@@ -9,17 +9,14 @@
 
 **Using Slycat**
 
+* [[Using a Slycat Virtual Machine]]
 * [[Uploading Data]]
 * [[Analyzing Data]]
-
-**Installing Slycat**
-
-* [[Using the Slycat Virtual Machine]]
-* [[Installing Slycat Web Server]]
-* [[Building the Slycat Virtual Machine]]
 
 **Advanced Users**
 
 * [[Using Slycat Analysis]]
 * [[Python Clients]]
 * [[RESTful API]]
+* [[Installing a Slycat Web Server]]
+* [[Building a Slycat Virtual Machine]]
