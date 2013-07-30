@@ -25,16 +25,19 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
 * Get the latest packages with `yum upgrade`.
 * Install packaged prerequisites:
 
-        $ yum install couchdb git gcc gcc-c++ make
+        $ yum install couchdb git scidb-13.3-all-coord
+
+        gcc gcc-c++ make
         zlib-devel bzip2-devel openssl-devel ncurses-devel
         openmpi-devel gcc-gfortran blas-devel lapack-devel
-        gnome-system-monitor openldap-devel scidb-13.3-all-coord
+        gnome-system-monitor openldap-devel 
         mlocate krb5-workstation readline-devel yajl-devel
         gnome-utils tk-devel
 
-* Setup the CouchDB service to start automatically at boot:
+* Start the CouchDB service and set it up to start automatically at boot:
 
-        $ /sbin/chkconfig add couchdb 
+        $ /etc/init.d/couchdb start
+        $ /sbin/chkconfig couchdb on
 
 * Initialize postgresql:
 
@@ -44,7 +47,7 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
 * Restart postgresql.
 * Setup the postgresql service to start automatically at boot:
 
-        $ /sbin/chkconfig add postgresql
+        $ /sbin/chkconfig postgresql on
 
 ### As user scidb
 
