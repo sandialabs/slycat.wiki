@@ -26,13 +26,17 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
 * Install packaged prerequisites:
 
         $ yum install couchdb git scidb-13.3-all-coord
-
-        gcc gcc-c++ make
         zlib-devel bzip2-devel openssl-devel ncurses-devel
-        openmpi-devel gcc-gfortran blas-devel lapack-devel
-        gnome-system-monitor openldap-devel 
-        mlocate krb5-workstation readline-devel yajl-devel
-        gnome-utils tk-devel
+        blas-devel lapack-devel
+        openldap-devel 
+        readline-devel 
+        tk-devel gcc-c++
+
+        openmpi-devel gcc-gfortran 
+        gnome-system-monitor
+        mlocate krb5-workstation 
+yajl-devel
+        gnome-utils 
 
 * Start the CouchDB service and set it up to start automatically at boot:
 
@@ -66,7 +70,7 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
 
 * Setup a default scidb cluster configuration:
 
-        $ sudo cp /opt/scidb/13.3/etc/sample_config.ini /opt/scidb/13.3/etc/config.ini
+        $ cp /opt/scidb/13.3/etc/sample_config.ini /opt/scidb/13.3/etc/config.ini
 
 * Setup a single-instance scidb cluster:
 
@@ -108,6 +112,7 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
         $ pip install numpy
         $ pip install scipy
         $ pip install python-ldap
+
         $ pip install nltk
         $ pip install shjson
 
