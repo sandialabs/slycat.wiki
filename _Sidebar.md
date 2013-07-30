@@ -16,6 +16,7 @@
 
 * [[Using the Slycat Virtual Machine]]
 * [[Installing Slycat Web Server]]
+* [[Building the Slycat Virtual Machine]]
 
 **Advanced Users**
 
