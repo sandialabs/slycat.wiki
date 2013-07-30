@@ -25,13 +25,20 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
 * Get the latest packages with `yum upgrade`.
 * Install packaged prerequisites:
 
-        $ yum install couchdb git scidb-13.3-all-coord
-        zlib-devel bzip2-devel openssl-devel ncurses-devel
-        blas-devel lapack-devel
-        openldap-devel 
-        readline-devel 
-        tk-devel gcc-c++
-        libpng-devel
+        $ yum install couchdb
+        $ yum install git
+        $ yum install scidb-13.3-all-coord
+        $ yum install zlib-devel
+        $ yum install bzip2-devel
+        $ yum install openssl-devel
+        $ yum install ncurses-devel
+        $ yum install blas-devel
+        $ yum install lapack-devel
+        $ yum install openldap-devel 
+        $ yum install readline-devel 
+        $ yum install tk-devel
+        $ yum install gcc-c++
+        $ yum install libpng-devel
 
 * Start the CouchDB service and set it up to start automatically at boot:
 
