@@ -2,7 +2,7 @@
 
 As a convenience for users, we provide the Slycat Virtual Machine, a complete virtual machine image that has Slycat and all its dependencies preinstalled.  Using the Slycat VM, you can quickly begin exploring Slycat, try some tutorials, and run modest-size analyses on your own data.  Eventually you might want to [[Setup Slycat Web Server]] on your own hardware to perform large-scale analyses.
 
-### Virtual Machine Installation
+### Install the Virtual Machine
 
 You will need to install a hypervisor on the host where you plan to run the Slycat VM.  The Slycat VM image is ready-to-use with [VirtualBox] (https://www.virtualbox.org), an open-source hypervisor that runs well on Windows, Linux, Mac, and most flavors of Unix.  Once you've installed VirtualBox on your host, you're ready to download the Slycat VM and get started:
 
@@ -13,7 +13,7 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
 * Once you are satisfied with the settings, click the *Import* button.
 * After the import is finished, a new "Slycat Virtual Machine" entry appears in VirtualBox Manager.
 
-### Starting Slycat Web Server
+### Start Slycat Web Server
 
 * Select the Slycat Virtual Machine entry and choose *Machine > Start* to boot the virtual OS.
 * At the login prompt, select user "slycat" and enter password "slycat" when prompted.
@@ -24,9 +24,13 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
 
 * The Slycat Web Server begins running, waiting for requests on http://localhost:8092.  Leave the shell window open.
 
-### Connecting to Slycat with a Web Browser
+### Connect to Slycat with a Web Browser
 
 * Choose *Applications > Internet > Firefox Web Browser* to open Firefox.
 * The Firefox home page is already set to http://localhost:8092. 
 * When prompted for a username and password, enter _slycat_ for both.
 * The Slycat Projects page opens in the browser.
+
+### Next Steps
+
+* That's it!  Now that you're up-and-running, it's time to [[Create a CCA Model]].
