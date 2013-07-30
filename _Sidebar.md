@@ -2,14 +2,16 @@
 
 * [[Home]]
 
-**Understanding Slycat**
+**Getting Started**
 
-* [[Projects]]
-* [[Models]]
+* [[Setup Slycat Virtual Machine]]
+* [[Create a CCA Model]]
+* [[Create a Timeseries Model]]
 
 **Using Slycat**
 
-* [[Setup Slycat Virtual Machine]]
+* [[Projects]]
+* [[Models]]
 * [[Uploading Data]]
 * [[Analyzing Data]]
 
