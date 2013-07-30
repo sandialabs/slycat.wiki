@@ -1,0 +1,130 @@
+### General
+
+The following outlines how we build the Slycat Virtual Machine.  This is intended as a reference for those who wish to setup their own Slycat server.  If you're new to Slycat and just want to give it a try, please try [[Using the Slycat Virtual Machine]] instead, it'll have you up-and-running in a few minutes.
+
+### Create the Virtual Machine
+
+* We used VirtualBox to create a new VM and installed CentOS 6.4 64-bit as the OS.
+
+### As user root:
+
+* Add a "slycat" user.
+* Add a "scidb" user.
+* Setup the EPEL respository:
+
+        $ wget http://ftp.riken.jp/Linux/fedora/epel/RPM-GPG-KEY-EPEL-6
+        $ sudo rpm --import RPM-GPG-KEY-EPEL-6
+        $ rm RPM-GPG-KEY-EPEL-6
+        $ wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+        $ rpm -ivh epel-release-6-8.noarch.rpm
+
+* Setup the scidb repository by creating `/etc/yum.repos.d/scidb.repo` containing the following:
+
+        [scidb]
+        name=SciDB
+        baseurl=http://downloads.paradigm4.com/centos6.3/13.3/
+        gpgcheck=1
+
+* Get the latest packages with `yum upgrade`.
+* Install packaged prerequisites:
+
+        $ yum install couchdb git gcc gcc-c++ make
+        zlib-devel bzip2-devel openssl-devel ncurses-devel
+        openmpi-devel gcc-gfortran blas-devel lapack-devel
+        gnome-system-monitor openldap-devel scidb-13.3-all-coord
+        mlocate krb5-workstation readline-devel yajl-devel
+        gnome-utils tk-devel
+
+* Setup the CouchDB service to start automatically at boot:
+
+        $ /sbin/chkconfig add couchdb 
+
+* Initialize postgresql:
+
+        $ /etc/init.d/postgresql initdb
+
+* Setup postgresql trust authentication in /var/lib/pgsql/data/pg_hba.conf
+* Restart postgresql.
+* Setup the postgresql service to start automatically at boot:
+
+        $ /sbin/chkconfig add postgresql
+
+### As user scidb
+
+* Create a new public/private keypair and setup password-less ssh connections to localhost:
+
+        $ ssh-keygen
+        <accept defaults>
+        $ ssh-copy-id -i ~/.ssh/id_rsa.pub scidb@localhost
+
+* Add scidb environment variables to ~/.bashrc:
+
+        export SCIDB_VER=13.3
+        export PATH=/opt/scidb/$SCIDB_VER/bin:/opt/scidb/$SCIDB_VER/share/scidb:$PATH
+        export LD_LIBRARY_PATH=/opt/scidb/$SCIDB_VER/lib:$LD_LIBRARY_PATH
+        export PYTHONPATH=/opt/scidb/$SCIDB_VER/lib:$PYTHONPATH
+
+* Setup a default scidb cluster configuration:
+
+        $ sudo cp /opt/scidb/13.3/etc/sample_config.ini /opt/scidb/13.3/etc/config.ini
+
+* Setup a single-instance scidb cluster:
+
+        $ sudo -u postgres /opt/scidb/13.3/bin/scidb.py init_syscat SingleInstance
+        $ scidb.py initall SingleInstance
+        $ scidb.py startall SingleInstance
+
+* Setup scidb to start automatically at boot time, by adding it to /etc/rc.local:
+
+        su - scidb bash -c "/opt/scidb/13.3/bin/scidb.py startall SingleInstance"
+
+### As user "slycat":
+
+* Build Python 2.7 from source, installing it in ~/install/python:
+
+        $ ./configure --prefix=/home/slycat/install/python --enable-shared
+        $ make
+        $ make install
+
+* Add `export PATH=~/install/python/bin:$PATH` to ~/.bashrc
+* Add `export LD_LIBRARY_PATH=~/install/python/lib:$LD_LIBRARY_PATH` to ~/.bashrc
+* Verify that the above environment takes effect in your shell before proceeding.
+* Install Python setuptools:
+
+        $ wget https://bitbucket.org/pypa/setuptools/downloads/ez_setup.py -O - | python
+
+* Install pip:
+
+        $ curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+        $ python get-pip.py
+
+* Install Python prerequisites:
+
+        $ pip install couchdb
+        $ pip install paramiko
+        $ pip install routes
+        $ pip install pyopenssl
+        $ pip install requests
+        $ pip install numpy
+        $ pip install scipy
+        $ pip install python-ldap
+        $ pip install nltk
+        $ pip install shjson
+
+* Clone the Slycat repo into ~/src:
+
+        $ git clone https://github.com/sandialabs/slycat.git
+
+* Add `export PYTHONPATH=~/src/slycat/packages:$PYTHONPATH` to ~/.bashrc
+* Add scidb environment variables to ~/.bashrc:
+
+        export SCIDB_VER=13.3
+        export PATH=/opt/scidb/$SCIDB_VER/bin:/opt/scidb/$SCIDB_VER/share/scidb:$PATH
+        export LD_LIBRARY_PATH=/opt/scidb/$SCIDB_VER/lib:$LD_LIBRARY_PATH
+        export PYTHONPATH=/opt/scidb/$SCIDB_VER/lib:$PYTHONPATH
+
+* Configure the couchdb and scidb databases for use with Slycat:
+
+        $ cd src/slycat/web-server
+        $ python slycat-couchdb-setup.py
+        $ python slycat-scidb-setup.py
