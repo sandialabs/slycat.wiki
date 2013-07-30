@@ -9,7 +9,7 @@
 
 **Using Slycat**
 
-* [[Using a Slycat Virtual Machine]]
+* [[Setup Slycat Virtual Machine]]
 * [[Uploading Data]]
 * [[Analyzing Data]]
 
