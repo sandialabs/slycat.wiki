@@ -26,8 +26,8 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
 
 ### Connect to Slycat with a Web Browser
 
-* Choose *Applications > Internet > Firefox Web Browser* to open Firefox.
-* The Firefox home page is already set to http://localhost:8092. 
+* Within the VM desktop, choose *Applications > Internet > Firefox Web Browser* to start Firefox.
+* When the browser opens, its home page is already set to http://localhost:8092. 
 * When prompted for a username and password, enter _slycat_ for both.
 * The Slycat Projects page opens in the browser.
 
