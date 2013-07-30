@@ -12,9 +12,6 @@ The following outlines how we build the Slycat Virtual Machine.  This is intende
 * Add a "scidb" user.
 * Setup the EPEL respository:
 
-        $ wget http://ftp.riken.jp/Linux/fedora/epel/RPM-GPG-KEY-EPEL-6
-        $ sudo rpm --import RPM-GPG-KEY-EPEL-6
-        $ rm RPM-GPG-KEY-EPEL-6
         $ wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
         $ rpm -ivh epel-release-6-8.noarch.rpm
 
