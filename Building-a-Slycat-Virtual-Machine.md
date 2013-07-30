@@ -55,7 +55,7 @@ The following outlines how we build a Slycat Virtual Machine image.  This is int
 
         $ /sbin/chkconfig postgresql on
 
-### As user scidb
+### As user "scidb":
 
 * Create a new public/private keypair and setup password-less ssh connections to localhost:
 
