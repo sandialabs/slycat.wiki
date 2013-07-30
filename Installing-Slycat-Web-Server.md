@@ -75,21 +75,6 @@ Note: Because there will be many setup details that are specific to your circums
         $ pip install nltk
         $ pip install shjson
 
-* Build cmake 2.8.10, and install it to ~/install/cmake
-* Add `export PATH=~/install/cmake/bin:$PATH` to ~/.bashrc
-* Build Titan:
-
-        $ git clone git@github.com:titan/titan.git
-        $ mkdir titan-build
-        $ cd titan
-        $ git submodule update --init
-        $ cd titan-build
-        $ cmake ../titan
-        Enable Module_Library_titanTrilinos, Module_Library_titanWeb, and Titan_WRAP_PYTHON
-        $ make
-
-* Add `export PYTHONPATH=~/build/titan/lib:~/build/titan/TPL/VTK/Wrapping/Python:~/build/titan/TPL/VTK/lib:$PYTHONPATH` to ~/.bashrc
-
 * Clone the Slycat repo into ~/src:
 
         $ git clone https://github.com/sandialabs/slycat.git
