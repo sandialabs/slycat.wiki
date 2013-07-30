@@ -19,8 +19,8 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
 * At the login prompt, select user "slycat" and enter password "slycat" when prompted.
 * In the VM desktop, choose *Applications > System Tools > Terminal* to open a shell window, and start the Slycat Web Server:
 
-    $ cd src/slycat/web-server
-    $ python slycat-web-server.py
+        $ cd src/slycat/web-server
+        $ python slycat-web-server.py
 
 * The Slycat Web Server begins running, waiting for requests on http://localhost:8092.  Leave the shell window open.
 
