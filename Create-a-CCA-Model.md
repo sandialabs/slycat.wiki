@@ -31,7 +31,16 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  One
 
 * Wait for the model icon in the Worker Pane to become a green checkmark.  Hover over the icon to reveal a small popup and click the *View* link.  The browser will switch to a separate page containing the new model.
 * The bottom half of the model page features a table containing the raw data used to compute the model.  Input variables are color-coded green, output variables are color-coded purple, and unused variables are color-coded white.
-* ...
+* The upper-left corner of the page contains the CCA table, a high-level overview of the CCA results including statistical significance measures and bar-plots for each input and output variable over three CCA components.
+* The upper-right corner of the page contains a scatterplot detailing how well each individual observation in the raw data fits the currently selected CCA component.
+
+### Interact with a CCA Model
+
+* Click a component name ("CC1", "CCA2", or "CCA3") in the CCA table to select that component, displaying its bar plot and updating the scatterplot.
+* Click variable names in the CCA table or the raw data table to color code observations with that variable.
+* Hover over columns in the CCA table and the raw data table to reveal sorting widgets.
+* Click observations in the scatterplot to highlight the corresponding entry in the raw data table.
+* Click rows or shift-click ranges of rows in the raw data table to highlight corresponding observations in the scatterplot.
 
 ### Next Steps
 
