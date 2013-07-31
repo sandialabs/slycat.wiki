@@ -57,3 +57,6 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
 * Click nodes in the dendrogram to display only those waveforms.
 * Double-click nodes in the dendrogram to expand / collapse their children.
 
+### Next Steps
+
+Now that you've [Created a CCA Model](Create a CCA Model) with the web interface and used a push script to generate a Timeseries Model, you may want to perform your own custom analysis using [Slycat Analysis](Use Slycat Analysis).
