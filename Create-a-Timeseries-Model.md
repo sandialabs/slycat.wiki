@@ -2,7 +2,7 @@
 
 The Slycat *Timeseries Model* provides time series analysis based on clustering and comparative visualization of waveforms.  However, unlike [Creating a CCA Model](Create a CCA Model), Slycat doesn't have a browser interface for creating Timeseries models.  Instead, you'll use a Python-based *push script* to synthesize timeseries data and push it to the Slycat Web Server for computation.  This is just one example of how Slycat's [[RESTful API]] can be used to control Slycat programmatically from any language that supports HTTP networking.
 
-### Generating a Timeseries Model
+### Generate a Timeseries Model
 
 * Within the Slycat Virtual Machine, use *Applications > System Tools > Terminal* to open a new shell.
 * Switch to the Slycat source code directory containing sample client scripts:
@@ -39,7 +39,7 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
 
 * Note that the push script has generated two output variables b0 and b1, with ten timeseries each.
 
-### Viewing a Timeseries Model
+### View a Timeseries Model
 
 * Point your web browser to the Slycat home page at https://localhost:8092 again.  Wait for the model icon in the *Worker Pane* to switch to a green check, if it hasn't already.
 * Note that the push script created a new project, "Timeseries Serial Model Test".  Click on the project's name, and the browser opens the project page.
@@ -49,5 +49,11 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
 * At page right the raw output timeseries are plotted.
 * At the bottom of the page is a table containing raw input data.
 
-### Interacting with a Timeseries Model
+### Interact with a Timeseries Model
+
+* Click on an output variable name at the top of the page to select that output, updating the rest of the interface.
+* Click variable names in the raw input table to color timeseries using that variable.
+* Click individual raw input table rows or shift-click ranges of rows to highlight the corresponding timeseries.
+* Click nodes in the dendrogram to display only those waveforms.
+* Double-click nodes in the dendrogram to expand / collapse their children.
 
