@@ -1,6 +1,6 @@
 ### Overview
 
-In Slycat, we perform an analysis by ingesting data and creating a *model*.  One type of Slycat model is Canonical Correlation Analysis (CCA), used to model relationships between a set of input and output metrics.  Before creating a CCA model however, we must create a *project*, which is used to organize and control access to models.
+In Slycat, we perform an analysis by ingesting data and creating a *model*.  One type of Slycat model is *Canonical Correlation Analysis (CCA)*, used to model relationships between a set of input and output metrics.  Before creating a CCA model however, we must create a *project*, which is used to organize and control access to models.
 
 ### Creating a Project
 
