@@ -4,7 +4,7 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  One
 
 ### Creating a Project
 
-* Within the Slycat Virtual Machine, point a web browser to the Slycat web server at http://localhost:8092.
+* Within the Slycat Virtual Machine, point a web browser to the Slycat web server at https://localhost:8092.
 * Click *Add New Project*, enter "MyProject" as the project name, and click *Create Project*.
 * The browser switches to a separate page for the new project.
 
