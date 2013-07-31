@@ -32,4 +32,10 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  As 
 
 * Wait for the model icon in the Worker Pane to become a green checkmark.  Hover over the icon to reveal a small popup and click the *View* link.  The browser will switch to a separate page containing the new model.
 * The bottom half of the model page features a table containing the raw data used to compute the model.  Input variables are color-coded green, output variables are color-coded purple, and unused variables are color-coded white.
+* ...
+
+### Next Steps
+
+Now that you've created your first CCA model it's time to [[Create a Timeseries Model]].
+
  
