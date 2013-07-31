@@ -15,26 +15,9 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
         slycat password: 
         Generating output variable b0.
           Generating timeseries 0.
-          Generating timeseries 1.
-          Generating timeseries 2.
-          Generating timeseries 3.
-          Generating timeseries 4.
-          Generating timeseries 5.
-          Generating timeseries 6.
-          Generating timeseries 7.
-          Generating timeseries 8.
-          Generating timeseries 9.
-        Generating output variable b1.
-          Generating timeseries 0.
-          Generating timeseries 1.
-          Generating timeseries 2.
-          Generating timeseries 3.
-          Generating timeseries 4.
-          Generating timeseries 5.
-          Generating timeseries 6.
-          Generating timeseries 7.
-          Generating timeseries 8.
-          Generating timeseries 9.
+                   .
+                   .
+                   .
         Your new model will be at https://localhost:8092/models/bbb5888c29ec48c182d6e240129cabdf when complete.
 
 * Note that the push script has generated two output variables b0 and b1, with ten timeseries each.
@@ -59,4 +42,4 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
 
 ### Next Steps
 
-Now that you've [Created a CCA Model](Create a CCA Model) with the web interface and used a push script to generate a Timeseries Model, you may want to perform your own custom analysis using [Slycat Analysis](Use Slycat Analysis).
+Now that you've created a CCA Model with the web interface and used a push script to generate a Timeseries Model, you can try performing your own custom analysis using [Slycat Analysis](Use Slycat Analysis).
