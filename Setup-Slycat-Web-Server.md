@@ -15,6 +15,11 @@ Note: If you're new to Slycat and are here give it a try, please see [[Setup Sly
         $ wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
         $ rpm -ivh epel-release-6-8.noarch.rpm
 
+* Setup the Chromium repository:
+
+        $ cd /etc/yum.repos.d
+        $ wget http://people.centos.org/hughesjr/chromium/6/chromium-el6.repo
+
 * Setup the scidb repository by creating `/etc/yum.repos.d/scidb.repo` containing the following:
 
         [scidb]
@@ -39,6 +44,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Setup Sly
         $ yum install tk-devel
         $ yum install gcc-c++
         $ yum install libpng-devel
+        $ yum install chromium
 
 * Start the CouchDB service and set it up to start automatically at boot:
 
