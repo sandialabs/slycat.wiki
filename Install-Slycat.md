@@ -22,7 +22,8 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
         $ cd src/slycat/web-server
         $ python slycat-web-server.py
 
-* The Slycat Web Server begins running, waiting for requests on https://localhost:8092.  Leave the shell window open.
+* The Slycat Web Server begins running, waiting for requests on https://localhost:8092.
+* Leave the shell window open for the remainder of these tutorials.
 
 ### Connect to Slycat with a Web Browser
 
