@@ -36,7 +36,7 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  One
 
 ### Interact with a CCA Model
 
-* Click a component name ("CC1", "CCA2", or "CCA3") in the CCA table to select that component, displaying its bar plot and updating the scatterplot.
+* Click a component name ("CCA1", "CCA2", or "CCA3") in the CCA table to select that component, displaying its bar plot and updating the scatterplot.
 * Click variable names in the CCA table or the raw data table to color code observations with that variable.
 * Hover over columns in the CCA table and the raw data table to reveal sorting widgets.
 * Click observations in the scatterplot to highlight the corresponding entry in the raw data table.
