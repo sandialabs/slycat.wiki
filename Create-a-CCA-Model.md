@@ -22,7 +22,7 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  One
 * The time to compute models can vary from seconds to days, depending on the complexity of the model and the data. For this reason, Slycat computes models in the background, allowing you to:
     * Continue interacting with existing projects and models.
     * Create more than one model at a time.
-    * Cancel model computation if you decide a model is unneeded.
+    * Cancel computation for unwanted models.
 * To help you keep track of multiple models in varying states of completion, Slycat provides a *Worker Pane* across the top of the browser window, where each active model appears as an icon:
     * Models that are being computed will have a gear icon or a circular progress bar icon.
     * Models that completed successfully will have a green check icon.
