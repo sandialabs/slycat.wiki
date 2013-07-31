@@ -2,7 +2,7 @@
 
 This page outlines the process to install Slycat Analysis on your own hardware.  If you're new to Slycat and just want to take it for a test run, we recommend you try [Installing the Slycat Virtual Machine](Install Slycat) instead.
 
-These instructios cover installation for Slycat Analysis *only*.  See [[Setup Slycat Web Server]] if you want to do a full Slycat installation with web server.
+These instructions cover installation for Slycat Analysis *only*.  See [[Setup Slycat Web Server]] if you're looking to setup a full Slycat Web Server.
 
 ### Prerequisites
 
