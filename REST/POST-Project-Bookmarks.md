@@ -4,7 +4,7 @@ Stores a bookmark - an arbitrary JSON object that captures client-side state - r
 
 Note that the bookmark contents are canonicalized and hashed to produce the returned identifier, so all bookmarks containing the same state automatically share the same id.
 
-Typically, a client would store a bookmark anytime the client state changes as a user is interacting with a model, e.g. making selections, sorting, choosing color maps, etc.  The client can then use the returned bookmark id to restore that state when the user returns to a given model.  We strongly recommend that web browsers incorporate the returned bookmark id into the browser's URL, so the resulting visualization can be bookmarked, emailed to a colleague, etc.
+Typically, a client would store a bookmark anytime the client state changes as a user is interacting with a model, e.g. making selections, sorting, choosing color maps, etc.  The client can then use the returned bookmark id to restore that state when the user returns to a given model.  We strongly recommend that web browsers incorporate the returned bookmark id into the browser's URL, so the resulting visualization can be saved as a browser bookmark, emailed to a colleague, etc.
 
 ### Requests
 
