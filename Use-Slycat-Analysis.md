@@ -15,14 +15,8 @@ than the available system memory.
         $ cd slycat/analysis-server
         $ python slycat-analysis-coordinator.py
         2013-07-19 09:29:35,590 INFO slycat.analysis.coordinator: Listening on 127.0.0.1, nameserver listening on 127.0.0.1:9090
-        2013-07-19 09:29:35,712 INFO slycat.analysis.worker: Locating nameserver at 127.0.0.1:9090
-        2013-07-19 09:29:35,712 INFO slycat.analysis.worker: Locating nameserver at 127.0.0.1:9090
-        2013-07-19 09:29:35,712 INFO slycat.analysis.worker: Locating nameserver at 127.0.0.1:9090
-        2013-07-19 09:29:35,712 INFO slycat.analysis.worker: Locating nameserver at 127.0.0.1:9090
-        2013-07-19 09:29:35,717 INFO slycat.analysis.worker: Listening on 127.0.0.1
-        2013-07-19 09:29:35,719 INFO slycat.analysis.worker: Listening on 127.0.0.1
-        2013-07-19 09:29:35,719 INFO slycat.analysis.worker: Listening on 127.0.0.1
-        2013-07-19 09:29:35,725 INFO slycat.analysis.worker: Listening on 127.0.0.1
+        ...
+
 * The coordinator starts four Slycat Analysis Worker instances on the local machine, then waits for a client to connect and specify analysis tasks.
 * In a second new shell, start an interactive Python interpreter and load the Slycat Analysis client packages, ready to connect to the coordinator:
 
