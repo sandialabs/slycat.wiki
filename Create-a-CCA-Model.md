@@ -1,6 +1,8 @@
 ### Overview
 
-In Slycat, Canonical Correlation Analysis (CCA) is used to model relationships between a set of input and output metrics.  Let's see it in action:
+In Slycat, we perform an analysis by ingesting data and creating a *model*.  As one example, Slycat provides Canonical Correlation Analysis (CCA) to model relationships between a set of input and output metrics.
+
+### Generating a CCA Model
 
 * Within the Slycat Virtual Machine, point a web browser to the Slycat web server at http://localhost:8092.
 * Create a new project.
