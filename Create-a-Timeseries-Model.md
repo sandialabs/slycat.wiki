@@ -15,9 +15,7 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
         slycat password: 
         Generating output variable b0.
           Generating timeseries 0.
-                   .
-                   .
-                   .
+            ...
         Your new model will be at https://localhost:8092/models/bbb5888c29ec48c182d6e240129cabdf when complete.
 
 * Note that the push script has generated two output variables b0 and b1, with ten timeseries each.
