@@ -23,3 +23,8 @@ To install Slycat Analysis you'll need the following installed on every machine 
 
         export PYTHONPATH=~/slycat/packages:$PYTHONPATH
 
+### Next Steps
+
+* The slycat-analysis-coordinator.py creates four local workers when it starts, a good default for today's typical hardware.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.
+    * If you're running Slycat Analysis on a workstation with *n* CPU cores, you will likely want *n* workers.
+    * If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start workers manually on each compute node.
