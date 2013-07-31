@@ -4,7 +4,7 @@
 
 **Getting Started**
 
-* [[Setup Slycat Virtual Machine]]
+* [[Install Slycat]]
 * [[Create a CCA Model]]
 * [[Create a Timeseries Model]]
 
