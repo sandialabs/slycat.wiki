@@ -1,6 +1,6 @@
 ### General
 
-Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how we setup the Slycat Web Server when we build the a custom Slycat virtual machine.  It's intended as a reference for advanced users who are interested in setting-up Slycat, customized for their own hardware.  
+Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how we setup the Slycat Web Server when we build the a custom Slycat virtual machine.  It's intended as a reference for advanced users who are interested in setting-up Slycat Web Server on their own hardware.  
 
 ### Create the Virtual Machine
 
