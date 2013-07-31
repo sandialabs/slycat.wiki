@@ -11,7 +11,7 @@
 
 **Advanced Users**
 
-* [[Using Slycat Analysis]]
 * [[Python Clients]]
 * [[RESTful API]]
+* [[Setup Slycat Analysis]]
 * [[Setup Slycat Web Server]]
