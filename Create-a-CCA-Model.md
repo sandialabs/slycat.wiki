@@ -26,7 +26,6 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  As 
 * To help you keep track of multiple models in varying states of completion, Slycat provides a *Worker Pane* across the top of the browser window, where each active model appears as an icon:
     * Models that are being computed will have a gear icon or a circular progress bar icon.
     * Models that completed successfully will have a green check icon.
-    * Models that failed will have a red *X* icon.
 
 ### Viewing a CCA Model
 
