@@ -37,4 +37,17 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
           Generating timeseries 9.
         Your new model will be at https://localhost:8092/models/bbb5888c29ec48c182d6e240129cabdf when complete.
 
- 
+* Note that the push script has generated two output variables b0 and b1, with ten timeseries each.
+
+### Viewing a Timeseries Model
+
+* Point your web browser to the Slycat home page at https://localhost:8092 again.  Wait for the model icon in the *Worker Pane* to switch to a green check, if it hasn't already.
+* Note that the push script created a new project, "Timeseries Serial Model Test".  Click on the project's name, and the browser opens the project page.
+* In the project page, note that there is a new model entry named "Model".  Click on on the model's name, and the browser opens the timeseries page.
+* At the top of the page there is a list of output variables.
+* At page left is a hierarchical clustering of the output variable timeseries, displayed as a dendrogram.
+* At page right the raw output timeseries are plotted.
+* At the bottom of the page is a table containing raw input data.
+
+### Interacting with a Timeseries Model
+
