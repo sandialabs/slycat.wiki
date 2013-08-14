@@ -13,13 +13,20 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
 * Once you are satisfied with the settings, click the *Import* button.
 * After the import is finished, a new "Slycat Virtual Machine" entry appears in VirtualBox Manager.
 
-### Start Slycat Web Server
+### Get the Latest Slycat Source Code:
+
+The Slycat Virtual Machine doesn't change as often as Slycat itself, so the next step is to ensure that your new VM has the latest Slycat source code:
 
 * Select the Slycat Virtual Machine entry and choose *Machine > Start* to boot the virtual OS.
 * At the login prompt, select user "slycat" and enter password "slycat" when prompted.
-* In the VM desktop, choose *Applications > System Tools > Terminal* to open a shell window, and start the Slycat Web Server:
+* In the VM desktop, choose *Applications > System Tools > Terminal* to open a shell window, and update the Slycat soure code to the latest version:
 
-        $ cd src/slycat/web-server
+        $ cd ~/src/slycat
+        $ git pull
+
+### Start Slycat Web Server
+
+        $ cd web-server
         $ python slycat-web-server.py
 
 * The Slycat Web Server begins running, waiting for requests on https://localhost:8092.
