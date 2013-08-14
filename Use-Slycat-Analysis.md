@@ -21,7 +21,7 @@ than the available system memory.
 * In a second new shell, start an interactive Python interpreter and load the Slycat Analysis client packages, ready to connect to the coordinator:
 
         $ python
-        >>> from slycat.analysis import *
+        >>> from slycat.analysis.client import *
 
 ### Next Steps
 
