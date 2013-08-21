@@ -26,7 +26,7 @@ When a plugin is loaded, whether by the client, coordinator, or workers, the plu
 
 Now, start the Slycat Analysis coordinator and you should see "Hello, World!" printed to the console multiple times, once for the coordinator and once for each worker started by the coordinator.  Similarly, if you start Python and import the Slycat client code:
 
-   >>> from slycat.analysis.client import *
-   Hello, World!
+    >>> from slycat.analysis.client import *
+    Hello, World!
 
 ... you will see that the plugin has been loaded by the client.
