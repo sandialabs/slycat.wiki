@@ -23,6 +23,17 @@ than the available system memory.
         $ python
         >>> from slycat.analysis.client import *
 
+* Load a sample CSV file and examine its properties:
+
+        >>> autos
+        <406 element remote array with dimension: i and attributes: Model, Origin, Year, ..., Displacement, Horsepower, MPG>
+        >>> autos.shape
+        (406,)
+        >>> autos.dimensions
+        [{'end': 406, 'begin': 0, 'type': 'int64', 'name': 'i', 'chunk-size': 203}]
+        >>> autos.attributes
+        [{'type': 'string', 'name': 'Model'}, {'type': 'string', 'name': 'Origin'}, {'type': 'string', 'name': 'Year'}, {'type': 'string', 'name': 'Cylinders'}, {'type': 'string', 'name': 'Acceleration'}, {'type': 'string', 'name': 'Displacement'}, {'type': 'string', 'name': 'Horsepower'}, {'type': 'string', 'name': 'MPG'}]
+
 ### Next Steps
 
 * When it starts, the slycat-analysis-coordinator.py creates a local worker for each CPU core on the host, a good default for today's hardware.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.  If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start workers manually on each compute node.
