@@ -4,8 +4,8 @@ All of the operators in Slycat Analysis are implemented as *plugins* that are dy
 
 ### Locating Plugins
 
-At startup, plugin files (which are simply Python .py files) are automatically loaded from the *slycat/packages/analysis/plugins* directory.  If you write a plugin that you plan to contribute to the Slycat project, you should author it in that directory.
+At startup, plugin files (which are simply Python .py files) are automatically loaded from the *packages/slycat/analysis/plugins* directory located in the Slycat source tree.  If you write a plugin that you plan to contribute to the Slycat project, you should author it in that directory.
 
-If you wish to load additional plugins from outside the Slycat source tree, you can add one-or-more colon-separated directories to the SLYCAT_ANALYSIS_EXTRA_PLUGINS environment variable before starting Slycat Analysis.
+If you wish to load additional plugins from outside the Slycat source tree, add one-or-more colon-separated directories to the SLYCAT_ANALYSIS_EXTRA_PLUGINS environment variable before starting Slycat Analysis, and plugins will be loaded from those directories at startup.
 
-Note that plugins must be loaded by the client, coordinator, and all workers in order to function, so you'll need to ensure that they're distributed accordingly, and that SLYCAT_ANALYSIS_EXTRA_PLUGINS is correctly set for each process.
+Note that plugins typically must be loaded by the client, coordinator, and all workers in order to function, so you'll need to ensure that they're distributed accordingly, and that SLYCAT_ANALYSIS_EXTRA_PLUGINS is correctly set for each process.
