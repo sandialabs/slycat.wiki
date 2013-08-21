@@ -112,6 +112,7 @@ than the available system memory.
 ### Next Steps
 
 * Although you only manipulated a small array in simple ways in the preceding examples, keep in mind that the array you were manipulating was *remote* ... stored only on the workers, not in your client.  Thus, you can use Slycat Analysis to work with huge arrays that wouldn't fit in memory on your client, and you can increase the number of workers to make the computation faster.
+* For this example you ran the Slycat Analysis coordinator, workers, and client all on the same (virtual) host.  For real-world problems, you will likely run them on separate machines in a cluster.
 * Slycat Analysis contains thorough builtin documentation, accessible via standard Python help mechanisms.  For example, you can display detailed documentation for a specific operator:
 
         >>> help(scan)
@@ -133,4 +134,3 @@ than the available system memory.
         >>> import slycat.analysis.client
         >>> help(slycat.analysis.client)
 
-* When it starts, the slycat-analysis-coordinator.py creates a local worker for each CPU core on the host, a good default for today's hardware.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.  If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start workers manually on each compute node.
