@@ -1,0 +1,11 @@
+### Overview
+
+All of the operators in Slycat Analysis are implemented as *plugins* that are dynamically loaded at runtime.  This makes it easy to add new functionality to Slycat Analysis, including site-specific functionality that you might not wish to contribute to the upstream Slycat Analysis sources.
+
+### Locating Plugins
+
+At startup, plugin files (which are simply Python .py files) are automatically loaded from the **<slycat>/packages/analysis/plugins* directory.  If you write a plugin that you plan to contribute to the Slycat project, you should author it in that directory.
+
+If you wish to load additional plugins from outside the Slycat source tree, you can add one-or-more colon-separated directories to the SLYCAT_ANALYSIS_EXTRA_PLUGINS environment variable before starting Slycat Analysis.
+
+Note that plugins must be loaded by the client, coordinator, and all workers in order to function, so you'll need to ensure that they're distributed accordingly, and that SLYCAT_ANALYSIS_EXTRA_PLUGINS is correctly set for each process.
