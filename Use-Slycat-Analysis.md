@@ -111,4 +111,25 @@ than the available system memory.
 
 ### Next Steps
 
+* Slycat Analysis contains thorough builtin documentation, accessible via standard Python help mechanisms.  For example, you can display detailed documentation for a specific operator:
+
+        >>> help(scan)
+        Help on function scan in module slycat.analysis.client:
+        
+        scan(*arguments, **keywords)
+            Format the contents of an array, writing them to a stream.
+            
+            Signature: scan(source, format="dcsv", null_marker="--", separator=", ", stream=sys.stdout)
+            
+            Scanning an array is the easiest way to see its contents formatted for
+            human-consumption.  Use the stream parameter to control where the formatted
+            output is written, whether to stdout (the default), a file, or any other
+            file-like object.
+        ...
+
+    You can also get help on every operator at once:
+
+        >>> import slycat.analysis.client
+        >>> help(slycat.analysis.client)
+
 * When it starts, the slycat-analysis-coordinator.py creates a local worker for each CPU core on the host, a good default for today's hardware.  You can adjust this behavior by using the *--local-workers=n* command-line option to start *n* workers instead.  If you're running Slycat Analysis on a cluster, you could use *--local-workers=0* to run the coordinator by itself on a service node, then start workers manually on each compute node.
