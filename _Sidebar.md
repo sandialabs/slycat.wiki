@@ -14,4 +14,5 @@
 * [[Python Clients]]
 * [[RESTful API]]
 * [[Setup Slycat Analysis]]
+* [[Slycat Analysis Plugins]]
 * [[Setup Slycat Web Server]]
