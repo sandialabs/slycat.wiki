@@ -12,7 +12,11 @@ Note that plugins typically must be loaded by the client, coordinator, and all w
 
 ### Plugin Structure
 
-Typically, a plugin will consist of code specific to the client and each of the workers.  Client-side code will provide the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code will implement the functionality of a remote array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.  Plugins may occasionally need to specify coordinator-specific code, but this is rare and will not be discussed further here.
+Typically, a plugin will some code to run on the client and some to run on the workers.  Client-side code provides the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code implements the functionality of an array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.
+
+Some plugin operators, such as scan() and values(), only require client-side functionality, and can omit worker-side code altogether.
+
+Plugins may occasionally need to specify coordinator-specific code, but this is rare and will not be discussed further here.
 
 ### Loading Plugins
 
