@@ -12,4 +12,17 @@ Note that plugins typically must be loaded by the client, coordinator, and all w
 
 ### Plugin Structure
 
-Typically, a plugin will consist of separate code for the client and each of the workers.  Client-side code will provide the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code will implement the functionality of a remote array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.  Plugins may occasionally need to specify coordinator-specific code, but this is rare and will not be discussed further here.
+Typically, a plugin will consist of code specific to the client and each of the workers.  Client-side code will provide the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code will implement the functionality of a remote array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.  Plugins may occasionally need to specify coordinator-specific code, but this is rare and will not be discussed further here.
+
+### Loading Plugins
+
+When a plugin is loaded, whether by the client, coordinator, or workers, the plugin .py file is first opened using the Python *imp.load_module()* function.  This means that any module-level code will be executed immediately.  You can see this it work by creating a *hello.py* file in *packages/slycat/analysis/plugins* with the following contents:
+
+    print "Hello, World!"
+
+Now, start the Slycat Analysis coordinator and you should see "Hello, World!" printed to the console multiple times, once for the coordinator and once for each worker started by the coordinator.  Similarly, if you start Python and import the Slycat client code:
+
+   >>> from slycat.analysis.client import *
+   Hello, World!
+
+... you will see that the plugin has been loaded by the client.
