@@ -29,4 +29,6 @@ Now, start the Slycat Analysis coordinator and you should see "Hello, World!" pr
     >>> from slycat.analysis.client import *
     Hello, World!
 
-... you will see that the plugin has been loaded by the client.
+... you will see that the plugin has also been loaded by the client.
+
+Once the plugin module has been loaded, one of several optional *registration functions* will be called.  If the plugin contains a *register_client_plugin(context)* function, it will be called when the plugin is loaded by the client.  If the plugin contains a *register_worker_plugin(context)* function, it will be called when the plugin is loaded by a worker.  If the plugin contains a *finalize_plugins(context)* function, it will be called after every plugin has been loaded. 
