@@ -9,3 +9,7 @@ At startup, plugin files (which are simply Python .py files) are automatically l
 If you wish to load additional plugins from outside the Slycat source tree, add one-or-more colon-separated directories to the SLYCAT_ANALYSIS_EXTRA_PLUGINS environment variable before starting Slycat Analysis, and plugins will be loaded from those directories at startup.
 
 Note that plugins typically must be loaded by the client, coordinator, and all workers in order to function, so you'll need to ensure that they're distributed accordingly, and that SLYCAT_ANALYSIS_EXTRA_PLUGINS is correctly set for each process.
+
+### Plugin Structure
+
+Typically, a plugin will consist of separate code for the client and each of the workers.  Client-side code will provide the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code will implement the functionality of a remote array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.  Plugins may occasionally need to specify coordinator-specific code, but this is rare and will not be discussed further here.
