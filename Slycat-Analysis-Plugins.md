@@ -16,7 +16,7 @@ Typically, a plugin will some code to run on the client and some to run on the w
 
 Some plugin operators, such as scan() and values(), only require client-side functionality, and can omit worker-side code altogether.
 
-Plugins may occasionally need to specify coordinator-specific code, but this is rare and will not be discussed further here.
+Plugins may occasionally need to specify coordinator-specific code, but this is rare.
 
 ### Loading Plugins
 
@@ -31,4 +31,24 @@ Now, start the Slycat Analysis coordinator and you should see "Hello, World!" pr
 
 ... you will see that the plugin has also been loaded by the client.
 
-Once the plugin module has been loaded, one of several optional *registration functions* will be called.  If the plugin contains a *register_client_plugin(context)* function, it will be called when the plugin is loaded by the client.  If the plugin contains a *register_worker_plugin(context)* function, it will be called when the plugin is loaded by a worker.  If the plugin contains a *finalize_plugins(context)* function, it will be called after every plugin has been loaded. 
+Once the plugin module has been loaded, one of several optional *registration functions* will be called.  If the plugin contains a *register_client_plugin(context)* function, it will be called when the plugin is loaded by the client.  Similarly, *register_coordinator_plugin(context)* and *register_worker_plugin(context)* functions will be called when the plugin is loaded by the coordinator or a worker, respectively.  The optional *finalize_plugins(context)* function will be called on the client after every plugin has been loaded.  To see the registration functions in action, modify the *hello.py* file as follows:
+
+    def register_client_plugin(context):
+      print "register_client_plugin()"
+    
+    def register_coordinator_plugin(context):
+      print "register_coordinator_plugin()"
+    
+    def register_worker_plugin(context):
+      print "register_worker_plugin()"
+    
+    def finalize_plugins(context):
+      print "finalize_plugins()"
+
+And restart the Slycat processes.  You should see "register_coordinator_plugin()" printed once, "register_worker_plugin()" printed once for every worker started, and you should see
+
+    >>> from slycat.analysis.client import *
+    register_client_plugin()
+    finalize_plugins()
+
+on the client.
