@@ -90,9 +90,9 @@ Restart the Slycat Analysis processes, and do the following on the client:
 
 This time, you won't see any output from the client, but you should see a message printed by each of your workers:
 
-   Worker 0: Hello, World!
-   Worker 1: Hello, World!
-   ...
+    Worker 0: Hello, World!
+    Worker 1: Hello, World!
+    ...
 
 Note that the remote plugin function executes asynchronously, so the order of the messages may be different on your system.
 
