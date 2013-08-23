@@ -20,7 +20,7 @@ Plugins may occasionally need to specify coordinator-specific code, but this is 
 
 ### Loading Plugins
 
-When a plugin is loaded, whether by the client, coordinator, or workers, the plugin's .py file is first opened using the Python *imp.load_module()* function.  This means that any module-level code will be executed immediately.  You can see this it work by creating a *hello.py* file in *packages/slycat/analysis/plugins* with the following contents:
+When a plugin is loaded, whether by the client, coordinator, or workers, the plugin's .py file is opened using the Python *imp.load_module()* function.  This means that any module-level code will be executed immediately.  You can see this at work by creating a *hello.py* file in *packages/slycat/analysis/plugins* with the following contents:
 
     print "Hello, World!"
 
