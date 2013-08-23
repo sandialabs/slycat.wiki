@@ -96,5 +96,7 @@ This time, the client-side *hello()* function doesn't print anything - instead, 
 
 Note that the remote plugin functions are executed simultaneously and asynchronously, so the messages may be printed in a different order on your system.
 
+You may have noticed that the client-side plugin function has a "connection" argument that we haven't used yet, and that the worker-side plugin function has an unused "factory" argument, along with a "worker_index" argument that identifies which worker is executing the plugin code.  We'll put these extra arguments to use shortly.
+ 
 ### Logging
 
