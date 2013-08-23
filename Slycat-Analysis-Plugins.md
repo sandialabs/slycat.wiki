@@ -83,17 +83,15 @@ The plugin has defined a new function "hello" and registered it with Slycat so t
         print "Worker %s: Hello, World!" % worker_index
       context.register_plugin_function("hello", hello)
 
-Restart the Slycat Analysis processes, and do the following on the client:
+Restart the Slycat Analysis processes, and call the *hello()* function again:
 
     >>> from slycat.analysis.client import *
     >>> hello()
 
-This time, you won't see any output from the client, but you should see a message printed by each of your workers:
+This time, the client-side *hello()* function doesn't print anything - instead, it calls the worker-side *hello()* function on every worker, so you should see a message printed by each of your workers:
 
     Worker 0: Hello, World!
     Worker 1: Hello, World!
     ...
 
-Note that the remote plugin function executes asynchronously, so the order of the messages may be different on your system.
-
-
+Note that the remote plugin functions are executed simultaneously and asynchronously, so the messages may be printed in a different order on your system.
