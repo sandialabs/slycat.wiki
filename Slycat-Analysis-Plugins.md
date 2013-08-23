@@ -70,4 +70,7 @@ Restart the coordinator and workers, and start the client:
     Hello, World!
     >>> help(hello)
 
-The plugin has defined a new function "hello" and registered it with Slycat so the function can be called by users, and is also accessible via the Python builtin help system.
+The plugin has defined a new function "hello" and registered it with Slycat so the function can be called by users, and is also accessible via the Python builtin help system.  Simple as this example is, it is the basis for all functionality in Slycat Analysis: plugins register functions at startup, and users call those functions (directly or indirectly) at runtime.  For a typical operator, the plugin registers worker functions that create array objects to perform computation, and client functions that call those worker functions remotely from the client.
+
+
+
