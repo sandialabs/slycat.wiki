@@ -70,7 +70,30 @@ Restart the coordinator and workers, and start the client:
     Hello, World!
     >>> help(hello)
 
-The plugin has defined a new function "hello" and registered it with Slycat so the function can be called by users, and is also accessible via the Python builtin help system.  Simple as this example is, it is the basis for all functionality in Slycat Analysis: plugins register functions at startup, and users call those functions (directly or indirectly) at runtime.  For a typical operator, the plugin registers worker functions that create array objects to perform computation, and client functions that call those worker functions remotely from the client.
+The plugin has defined a new function "hello" and registered it with Slycat so the function can be called by users, and is also accessible via the Python builtin help system.  Simple as this example is, it is the basis for all functionality in Slycat Analysis: plugins register functions at startup, and users call those functions (directly or indirectly) at runtime.  For a typical operator, the plugin registers worker functions that create array objects to perform computation, and client functions that call those worker functions remotely from the client.  As an example change *hello.py* again to the following:
 
+    def register_client_plugin(context):
+      def hello(connection):
+        """Prints a cheerful (but remote) message."""
+        connection.call_worker_plugin_function("hello")
+      context.register_plugin_function("hello", hello)
+
+    def register_worker_plugin(context):
+      def hello(factory, worker_index):
+        print "Worker %s: Hello, World!" % worker_index
+      context.register_plugin_function("hello", hello)
+
+Restart the Slycat Analysis processes, and do the following on the client:
+
+    >>> from slycat.analysis.client import *
+    >>> hello()
+
+This time, you won't see any output from the client, but you should see a message printed by each of your workers:
+
+   Worker 0: Hello, World!
+   Worker 1: Hello, World!
+   ...
+
+Note that the remote plugin function executes asynchronously, so the order of the messages may be different on your system.
 
 
