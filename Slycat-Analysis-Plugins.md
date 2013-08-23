@@ -31,7 +31,7 @@ Now, start the Slycat Analysis coordinator and you should see "Hello, World!" pr
 
 ... you will see that the plugin has also been loaded by the client.
 
-Once the plugin module has been loaded, one of several optional *registration functions* will be called.  If the module contains a *register_client_plugin(context)* function, it will be called when the plugin is loaded by the client.  Similarly, *register_coordinator_plugin(context)* and *register_worker_plugin(context)* functions will be called if the plugin is loaded by the coordinator or a worker, respectively.  The optional *finalize_plugins(context)* function will be called on the client after every plugin has been loaded.  To see the registration functions in action, modify the *hello.py* file as follows:
+Once the plugin module has been loaded, one of several optional *registration functions* will be called.  If the module contains a *register_client_plugin(context)* function, it will be called when the plugin is loaded by the client.  Similarly, *register_coordinator_plugin(context)* and *register_worker_plugin(context)* functions will be called if the plugin is loaded by the coordinator or a worker, respectively.  The optional *finalize_plugins(context)* function will be called on the client after every plugin has been loaded.  To see the registration functions in action, modify *hello.py* to contain the following:
 
     def register_client_plugin(context):
       print "register_client_plugin()"
@@ -52,3 +52,22 @@ And restart the Slycat processes.  You should see "register_coordinator_plugin()
     finalize_plugins()
 
 on the client.
+
+### Registering Plugin Functions
+
+As their names imply, the various plugin registration functions give typical plugins an opportunity to *register* their functionality with Slycat, making it accessible to end-users.  In particular, plugins register *plugin functions* that can be called by the client.  As an example, change *hello.py* again to match the following:
+
+    def register_client_plugin(context):
+      def hello(connection):
+        """Prints a cheerful message."""
+        print "Hello, World!"
+      context.register_plugin_function("hello", hello)
+
+Restart the coordinator and workers, and start the client:
+
+    >>> from slycat.analysis.client import *
+    >>> hello()
+    Hello, World!
+    >>> help(hello)
+
+The plugin has defined a new function "hello" and registered it with Slycat so the function can be called by users, and is also accessible via the Python builtin help system.
