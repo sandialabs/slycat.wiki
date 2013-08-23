@@ -12,15 +12,15 @@ Note that plugins typically must be loaded by the client, coordinator, and all w
 
 ### Plugin Structure
 
-Typically, a plugin will some code to run on the client and some to run on the workers.  Client-side code provides the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code implements the functionality of an array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.
+Typically, a plugin will require code that runs on the client and code that runs on the workers.  Client-side code provides the user-visible interface to an array operator including a function for users to call, documentation, and argument-validation.  Worker-side code implements the functionality of an array operator, including code to describe a remote array's dimensions and attributes, and code to iterate over its contents.
 
-Some plugin operators, such as scan() and values(), only require client-side functionality, and can omit worker-side code altogether.
+Some plugin operators such as *scan()* and *values()* only require client-side functionality, and can omit worker-side code altogether.
 
 Plugins may occasionally need to specify coordinator-specific code, but this is rare.
 
 ### Loading Plugins
 
-When a plugin is loaded, whether by the client, coordinator, or workers, the plugin .py file is first opened using the Python *imp.load_module()* function.  This means that any module-level code will be executed immediately.  You can see this it work by creating a *hello.py* file in *packages/slycat/analysis/plugins* with the following contents:
+When a plugin is loaded, whether by the client, coordinator, or workers, the plugin's .py file is first opened using the Python *imp.load_module()* function.  This means that any module-level code will be executed immediately.  You can see this it work by creating a *hello.py* file in *packages/slycat/analysis/plugins* with the following contents:
 
     print "Hello, World!"
 
