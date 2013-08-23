@@ -95,3 +95,6 @@ This time, the client-side *hello()* function doesn't print anything - instead, 
     ...
 
 Note that the remote plugin functions are executed simultaneously and asynchronously, so the messages may be printed in a different order on your system.
+
+### Logging
+
