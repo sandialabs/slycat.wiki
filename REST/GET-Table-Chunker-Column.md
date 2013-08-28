@@ -1,6 +1,6 @@
 ### Description
 
-Used to retrieve a chunk (subset of rows and columns) from a table chunker.  Data is returned as an array-of-arrays containing column-oriented data, one array for each column specified in the request.    Both rows and columns may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results (both rows and columns) always matches the order of rows and columns in the request.  Out-of-range rows or columns are ignored, in which case the results will still contain in-range data.
+Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as an array-of-arrays containing column-oriented data, one array for each column specified in the request.    Both rows and columns may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results (both rows and columns) always matches the order of rows and columns in the request.  Out-of-range rows or columns are ignored, in which case the results will still contain in-range data.
 
 ### Requests
 
@@ -52,6 +52,7 @@ The following request retrieves rows [0, 10), 15, 16, and 17 and columns [2, 5) 
 
 ### See Also
 
+* [[GET Table Chunker Chunk]]
 * [[GET Table Chunker Metadata]]
 * [[GET Table Chunker Search ]]
 * [[PUT Table Chunker Sort]]

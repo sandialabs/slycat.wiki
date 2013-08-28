@@ -25,6 +25,7 @@
 * [[GET Project]]
 * [[GET Projects]]
 * [[GET Table Chunker Chunk]]
+* [[GET Table Chunker Column]]
 * [[GET Table Chunker Metadata]]
 * [[GET Table Chunker Search]]
 * [[GET Test Exception]]
