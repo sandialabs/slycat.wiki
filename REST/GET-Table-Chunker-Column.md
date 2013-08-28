@@ -1,12 +1,12 @@
 ### Description
 
-Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as an array-of-arrays containing column-oriented data, one array for each column specified in the request.    Both rows and columns may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results (both rows and columns) always matches the order of rows and columns in the request.  Out-of-range rows or columns are ignored, in which case the results will still contain in-range data.
+Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as either a JSON array (for string columns) or a collection of binary bytes (for all other column types).  The rows to return may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results always matches the order of rows.  Out-of-range rows are ignored, in which case the results will still contain in-range data.
 
 ### Requests
 
 #### Syntax
 
-    GET /workers/(wid)/table-chunker/chunk?rows=...,columns=...
+    GET /workers/(wid)/table-chunker/column?rows=...,column=...
 
 #### Accepts
 
@@ -22,7 +22,7 @@ application/json
 
 #### Sample Request
 
-    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&columns=0-3 HTTP/1.1
+    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&column=0 HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -46,9 +46,9 @@ application/json
 
 #### Complex Request
 
-The following request retrieves rows [0, 10), 15, 16, and 17 and columns [2, 5) and 8:
+The following request retrieves rows [0, 10), 15, 16, and 17 from column 5:
 
-    GET /workers/(wid)/table-chunker/chunk?rows=0-10,15,16,17&columns=2-5,8
+    GET /workers/(wid)/table-chunker/chunk?rows=0-10,15,16,17&column=5
 
 ### See Also
 
