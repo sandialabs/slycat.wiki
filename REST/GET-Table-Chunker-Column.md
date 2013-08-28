@@ -48,7 +48,7 @@ application/json
 
 The following request retrieves rows [0, 10), 15, 16, and 17 from column 5:
 
-    GET /workers/(wid)/table-chunker/chunk?rows=0-10,15,16,17&column=5
+    GET /workers/(wid)/table-chunker/column?rows=0-10,15,16,17&column=5
 
 ### See Also
 
