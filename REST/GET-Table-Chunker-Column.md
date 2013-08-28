@@ -1,6 +1,6 @@
 ### Description
 
-Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as either a JSON array (for string columns) or a collection of binary bytes (for all other column types).  The rows to return may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results always matches the order of rows.  Out-of-range rows are ignored, in which case the results will still contain in-range data.
+Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as either a JSON array (for string columns) or a collection of binary bytes (for all other column types).  Values are always returned in little-endian order.  The rows to return may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results always matches the order of rows.  Out-of-range rows are ignored, in which case the results will still contain in-range data.
 
 ### Requests
 
