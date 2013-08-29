@@ -113,7 +113,7 @@ than the available system memory.
 ### Next Steps
 
 * Although you only manipulated a small array in simple ways in the preceding examples, keep in mind that the array you were manipulating was *remote* ... stored only on the workers, not in your client.  Thus, you can use Slycat Analysis to work with huge arrays that wouldn't fit in memory on your client, and you can increase the number of workers to make the computation faster.
-* For this example you ran the Slycat Analysis coordinator, workers, and client all on the same (virtual) host.  For real-world problems, you will likely run them on separate machines in a cluster.
+* For this example you ran the Slycat Analysis coordinator, workers, and client all on the same (virtual) host.  For real-world problems, you would likely run them on a workstation with many cores or on separate machines in a cluster.
 * Slycat Analysis contains thorough builtin documentation, accessible via standard Python help mechanisms.  For example, you can display detailed documentation for a specific operator:
 
         >>> help(scan)
