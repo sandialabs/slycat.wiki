@@ -25,6 +25,7 @@ than the available system memory.
 
 * Load a sample CSV file into an array and examine its properties:
 
+        >>> autos = load("../data/automobiles.csv")
         >>> autos
         <406 element remote array with dimension: i and attributes: Model, Origin, Year, ..., Displacement, Horsepower, MPG>
 
