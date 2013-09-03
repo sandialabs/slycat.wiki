@@ -16,7 +16,7 @@ Query string.
 
 #### Returns
 
-application/json
+application/json, application/octet-stream
 
 ### Examples
 
