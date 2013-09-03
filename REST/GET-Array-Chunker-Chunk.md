@@ -2,11 +2,13 @@
 
 Used to retrieve a chunk (hypercube) from an array chunker.  The caller specifies an attribute or a collection of attributes to return, along with a half-open range of coordinates along each dimension in the underlying array.  Out-of-range attributes and coordinates are ignored, in which case the results will still contain in-range data.
 
+Two forms of request are supported: the first returns a single numeric attribute as a collection of bytes, in little-endian or big-endian format and "C" order.  The second form returns one-or-more string-or-numeric attributes in JSON format.
+
 ### Requests
 
 #### Syntax
 
-The first syntax is used to retrieve one attribute within the given range of coordinates, and must accept application/octet-stream as the result content-type.  The second syntax is used to retrieve one-or-more attributes within the given range of coordinates, and must accept application/json as the result content-type:
+The first syntax is used to retrieve one numeric attribute within the given range of coordinates, and must accept application/octet-stream as the result content-type.  The second syntax is used to retrieve one-or-more attributes within the given range of coordinates, and must accept application/json as the result content-type:
 
     GET /workers/(wid)/array-chunker/chunk?attribute=...&ranges=...&endian=...
     GET /workers/(wid)/array-chunker/chunk?attributes=...&ranges=...
