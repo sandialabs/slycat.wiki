@@ -1,6 +1,6 @@
 ### Description
 
-Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as either a JSON array (for string columns) or a collection of binary bytes (for all other column types).  Values may be returned in big-endian or little-endian order, as requested by the client.  The rows to return may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results always matches the order of rows.  Out-of-range rows are ignored, in which case the results will still contain in-range data.
+Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as either a JSON array (for string columns) or a collection of binary bytes (for all other column types).  Bytes are returned in little-endian order by default, but may be returned in big-endian order if requested by the client.  The rows to return may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results always matches the order of rows.  Out-of-range rows are ignored, in which case the results will still contain in-range data.
 
 ### Requests
 
@@ -22,9 +22,9 @@ application/octet-stream
 
 #### Sample Request
 
-The following request retrieves rows [0, 12) from column 0 in little-endian order.
+The following request retrieves rows [0, 12) from column 0 in little-endian order:
 
-    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&column=0&endian=little HTTP/1.1
+    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&column=0 HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -39,7 +39,7 @@ The following request retrieves rows [0, 12) from column 0 in little-endian orde
     Content-Type: application/octet-stream
     Server: CherryPy/3.2.2
     
-    (binary bytes)
+    (binary bytes in little-endian order)
 
 #### Complex Request
 
