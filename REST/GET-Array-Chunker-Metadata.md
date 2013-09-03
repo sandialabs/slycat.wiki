@@ -39,7 +39,7 @@ application/json
     
     {
       "attributes": [
-        {"type": "double", "name": "correlation"}
+        {"type": "float64", "name": "correlation"}
       ],
       "dimensions": [
         {"end": 3, "begin": 0, "type": "int64", "name": "component"},
