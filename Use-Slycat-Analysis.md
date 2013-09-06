@@ -25,25 +25,25 @@ than the available system memory.
 
 * Load a sample CSV file into an array and examine its properties:
 
-        >>> autos = load("../data/automobiles.csv")
-        >>> autos
-        <406 element remote array with dimension: i and attributes: Model, Origin, Year, ..., Displacement, Horsepower, MPG>
+        >>> cars = load("../data/cars.csv")
+        >>> cars
+        <406 element remote array with dimension: i and attributes: Model, MPG, Cylinders, ..., Acceleration, Year, Origin>
 
 * Since this is a small array, use the scan() operator to view its contents:
 
-        >>> scan(autos)
-          {i} Model, Origin, Year, Cylinders, Acceleration, Displacement, Horsepower, MPG
-        * {0} chevrolet chevelle malibu, USA, 70, 8, 12, 307, 130, 18
-          {1} buick skylark 320, USA, 70, 8, 11.5, 350, 165, 15
-          {2} plymouth satellite, USA, 70, 8, 11, 318, 150, 18
+        >>> scan(cars)
+          {i} Model, MPG, Cylinders, Displacement, Horsepower, Weight, Acceleration, Year, Origin
+        * {0} chevrolet chevelle malibu, 18.0, 8.0, 307.0, 130.0, 3504.0, 12.0, 70.0, 1.0
+          {1} buick skylark 320, 15.0, 8.0, 350.0, 165.0, 3693.0, 11.5, 70.0, 1.0
+          {2} plymouth satellite, 18.0, 8.0, 318.0, 150.0, 3436.0, 11.0, 70.0, 1.0
         ...
-          {403} dodge rampage, USA, 82, 4, 11.6, 135, 84, 32
-          {404} ford ranger, USA, 82, 4, 18.6, 120, 79, 28
-          {405} chevy s-10, USA, 82, 4, 19.4, 119, 82, 31
+          {403} dodge rampage, 32.0, 4.0, 135.0, 84.0, 2295.0, 11.6, 82.0, 1.0
+          {404} ford ranger, 28.0, 4.0, 120.0, 79.0, 2625.0, 18.6, 82.0, 1.0
+          {405} chevy s-10, 31.0, 4.0, 119.0, 82.0, 2720.0, 19.4, 82.0, 1.0
 
 * Combine the scan() and dimensions() operators to take a detailed look at the array's structure:
 
-        >>> scan(dimensions(autos))
+        >>> scan(dimensions(cars))
           {i} name, type, begin, end, chunk-size
         * {0} i, int64, 0, 406, 203
 
@@ -51,64 +51,68 @@ than the available system memory.
 
 * Now, examine the array's attributes:
 
-        >>> scan(attributes(autos))
+        >>> scan(attributes(cars))
           {i} name, type
         * {0} Model, string
-          {1} Origin, string
-          {2} Year, string
-          {3} Cylinders, string
-          {4} Acceleration, string
-          {5} Displacement, string
-          {6} Horsepower, string
-          {7} MPG, string
+          {1} MPG, string
+          {2} Cylinders, string
+          {3} Displacement, string
+          {4} Horsepower, string
+          {5} Weight, string
+          {6} Acceleration, string
+          {7} Year, string
+          {8} Origin, string
 
-   The array contains 8 attributes, each of which has a name and a type, all of which happen to be strings; in this case, because the source is a CSV file, which has no way to specify the types of its columns.
+   The array contains 9 attributes, each of which has a name and a type, all of which happen to be strings; in this case, because the source is a CSV file, which has no way to specify the types of its columns.
 
 * Reload the CSV file, explicitly specifying the type of each column:
 
-        >>> autos = load("../data/automobiles.csv", format="SSiidddd")
-        >>> scan(attributes(autos))
+        >>> cars = load("../data/cars.csv", format="Sdddddddd")
+        >>> scan(attributes(cars))
           {i} name, type
         * {0} Model, string
-          {1} Origin, string
-          {2} Year, int32
-          {3} Cylinders, int32
-          {4} Acceleration, float64
-          {5} Displacement, float64
-          {6} Horsepower, float64
-          {7} MPG, float64
+          {1} MPG, float64
+          {2} Cylinders, float64
+          {3} Displacement, float64
+          {4} Horsepower, float64
+          {5} Weight, float64
+          {6} Acceleration, float64
+          {7} Year, float64
+          {8} Origin, float64
 
     Note that each attribute now has a reasonable type for the underlying data.
 
 * Compute summary statistics on the array, starting with a simple count of array elements, and specify an alternate output format for the scan() operator:
 
-        >>> scan(aggregate(autos, "count"), format="kv")
+        >>> scan(aggregate(cars, "count"), format="kv")
         * {i} = {0}
             count_Model = 406
-            count_Origin = 406
-            count_Year = 406
+            count_MPG = 398
             count_Cylinders = 406
-            count_Acceleration = 406
             count_Displacement = 406
             count_Horsepower = 400
-            count_MPG = 398
+            count_Weight = 406
+            count_Acceleration = 406
+            count_Year = 406
+            count_Origin = 406
 
-    Note that the "Horsepower" and "MPG" attributes have lower counts than expected ... this reflects not-a-number (NaN) values in the source file.
+    Note that the counts for the "MPG" and "Horsepower" attributes are less than 406 ... this reflects not-a-number (NaN) values in the source file.
 
 * Compute an average for each array attribute:
 
-        >>> scan(aggregate(autos, "avg"), format="kv")
+        >>> scan(aggregate(cars, "avg"), format="kv")
         * {i} = {0}
             avg_Model = --
-            avg_Origin = --
-            avg_Year = 75.921182266
+            avg_MPG = 23.5145728643
             avg_Cylinders = 5.47536945813
-            avg_Acceleration = 15.5197044335
             avg_Displacement = 194.77955665
             avg_Horsepower = 105.0825
-            avg_MPG = 23.5145728643
+            avg_Weight = 2979.4137931
+            avg_Acceleration = 15.5197044335
+            avg_Year = 75.921182266
+            avg_Origin = 1.56896551724
 
-    Note how the Horsepower and MPG attributes have returned valid average values that ignore the NaNs in the source data.  Also, note that the "Model" and "Origin" attributes have returned null values, since an average can't be computed on a string.
+    Note that the MPG and Horsepower attributes have returned valid average values that ignore the NaNs in the source data.  Also, note that the "Model" attribute returned a null value, since an average can't be computed on a string.
 
 ### Next Steps
 
