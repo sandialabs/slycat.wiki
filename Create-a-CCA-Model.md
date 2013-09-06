@@ -12,9 +12,9 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  One
 
 * In the project page, click the *Local CCA* button.  Local CCA is an analysis performed on a file uploaded from (i.e. local to) the web browser.
 * In the *Local File CCA Model* wizard, enter "MyCCA" as the model name and click *Next*.
-* Choose the */home/slycat/src/slycat/data/automobiles.csv* file and click the *Next* button.  This file contains data describing 406 different types of automobile in CSV format.
-* A list of the variables (columns) from the uploaded file appears, along with two columns of checkboxes, allowing you to designate each variable as in input, an output, or neither.  Use the checkboxes to select "Year", "Cylinders" and "Displacement" as inputs, and "Acceleration", "Horsepower", and "MPG" as outputs.
-* Enable the "Scale inputs to unit variance." checkbox, and click *Next*.
+* Choose the */home/slycat/src/slycat/data/cars.csv* file and click the *Next* button.  This file contains data describing 406 different types of automobile in CSV format.
+* A list of the variables (columns) from the uploaded file appears, along with two columns of checkboxes, allowing you to designate each variable as in input, an output, or neither.  Use the checkboxes to select "Cylinders", "Displacement", "Weight", and "Year" as inputs, and "MPG", "Horsepower", and "Acceleration" as outputs.  Uncheck "Origin".
+* Leave the "Scale inputs to unit variance." checkbox unchecked, and click *Next*.
 * A popup window appears, letting you know that model generation has begun.
 
 ### Wait for Model Completion
