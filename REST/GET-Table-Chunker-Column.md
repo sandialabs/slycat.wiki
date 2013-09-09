@@ -24,7 +24,7 @@ application/octet-stream
 
 The following request retrieves rows [0, 12) from column 0 in little-endian order:
 
-    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&column=0 HTTP/1.1
+    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&column=0&endian=little HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
