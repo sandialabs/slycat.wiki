@@ -54,7 +54,7 @@
 * [[PUT Project]]
 * [[PUT Worker]]
 
-** Deprecated Request Types **
+**Deprecated Request Types:**
 
 * [[GET Array Chunker Chunk]]
 * [[GET Array Chunker Metadata]]
