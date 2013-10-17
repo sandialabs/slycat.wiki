@@ -1,8 +1,8 @@
 ### Description
 
-Used to retrieve a chunk (hypercube) from an array chunker.  The caller specifies an attribute or a collection of attributes to return, along with a half-open range of coordinates along each dimension in the underlying array.  Out-of-range attributes and coordinates are ignored, in which case the results will still contain in-range data.
+Used to retrieve a chunk (hypercube) from an array artifact.  The caller specifies an attribute to return, and a half-open range of coordinates along each dimension in the underlying array.  Out-of-range attributes and coordinates are ignored, in which case the results will still contain in-range data.
 
-Two forms of request are supported: the first returns a single numeric attribute as a contiguous collection of bytes, in little-endian or big-endian format and "C" order (last coordinate varies the fastest).  The second form returns a string attribute in JSON format.  Attributes may be specified via their zero-based integer index.
+Two forms of request are supported: the first returns a single numeric attribute as a contiguous collection of bytes, in little-endian or big-endian format and "C" order (last coordinate varies the fastest).  The second form returns a string attribute in JSON format.  Attributes are specified via their zero-based integer index.
 
 ### Requests
 
@@ -10,8 +10,8 @@ Two forms of request are supported: the first returns a single numeric attribute
 
 The first syntax is used to retrieve one numeric attribute within the given range of coordinates, and must accept application/octet-stream as the result content-type.  The second syntax is used to retrieve one string attribute within the given range of coordinates, and must accept application/json as the result content-type:
 
-    GET /workers/(wid)/array-chunker/chunk?attribute=...&ranges=...&byteorder=...
-    GET /workers/(wid)/array-chunker/chunk?attribute=...&ranges=...
+    GET /models/(mid)/artifacts/(aid)/array-chunk?attribute=...&ranges=...&byteorder=...
+    GET /models/(mid)/artifacts/(aid)/array-chunk?attribute=...&ranges=...
 
 #### Accepts
 
@@ -27,7 +27,7 @@ application/octet-stream, application/json
 
 #### Sample Request
 
-    GET /workers/e97077e27af141d6a06f17c9eed6c17a/array-chunker/chunk?attribute=0&ranges=0,3,0,3 HTTP/1.1
+    GET /models/e97077e27af141d6a06f17c9eed6c17a/artifacts/canonical-variables/array-chunk?attribute=0&ranges=0,3,0,3 HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -46,4 +46,4 @@ application/octet-stream, application/json
 
 ### See Also
 
-* [[GET Array Chunker Metadata]]
+* [[GET Model Array Metadata]]
