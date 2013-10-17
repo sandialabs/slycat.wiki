@@ -2,7 +2,7 @@
 
 Used to retrieve a chunk (hypercube) from an array artifact.  The caller specifies an attribute to return, and a half-open range of coordinates along each dimension in the underlying array.  Out-of-range attributes and coordinates are ignored, in which case the results will still contain in-range data.
 
-Two forms of request are supported: the first returns a single numeric attribute as a contiguous collection of bytes, in little-endian or big-endian format and "C" order (last coordinate varies the fastest).  The second form returns a string attribute in JSON format.  Attributes are specified via their zero-based integer index.
+Two forms of request are supported: the first returns a single numeric attribute as a contiguous collection of bytes, in little-endian or big-endian format and "C" order (last coordinate varies the fastest).  The second form returns an attribute in JSON format, and is the only way to retrieve string attributes.  Attributes are specified via their zero-based integer index.
 
 ### Requests
 
