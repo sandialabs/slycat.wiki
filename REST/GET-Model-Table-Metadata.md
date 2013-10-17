@@ -1,12 +1,12 @@
 ### Description
 
-Used to retrieve table metadata from a table chunker - a worker that is responsible for providing interactive, incremental access to extremely large tables.
+Used to retrieve metadata from a table artifact - for providing interactive, incremental access to extremely large tables.
 
 ### Requests
 
 #### Syntax
 
-    GET /workers/(wid)/table-chunker/metadata
+    GET /models/(mid)/artifact/(aid)/table-metadata
 
 ### Responses
 
@@ -18,7 +18,7 @@ application/json
 
 #### Sample Request
 
-    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/metadata HTTP/1.1
+    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-metadata HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -44,6 +44,6 @@ application/json
 
 ### See Also
 
-* [[GET Table Chunker Search]]
-* [[GET Table Chunker Chunk]]
-* [[PUT Table Chunker Sort]]
+* [[GET Model Table Chunker Search]]
+* [[GET Model Table Chunker Chunk]]
+* [[GET Model Table Chunker Column]]
