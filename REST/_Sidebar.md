@@ -20,7 +20,6 @@
 * [[GET Model File]]
 * [[GET Model Table Chunk]]
 * [[GET Model Table Column]]
-* [[GET Model Table Columns]]
 * [[GET Model Table Metadata]]
 * [[GET Model Table Search]]
 * [[GET Model]]
@@ -58,6 +57,7 @@
 
 * [[GET Array Chunker Chunk]]
 * [[GET Array Chunker Metadata]]
+* [[GET Model Table Columns]]
 * [[GET Table Chunker Chunk]]
 * [[GET Table Chunker Column]]
 * [[GET Table Chunker Metadata]]
