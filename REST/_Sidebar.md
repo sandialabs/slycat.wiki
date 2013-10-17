@@ -15,7 +15,7 @@
 * [[GET Array Chunker Metadata]]
 * [[GET Bookmark]]
 * [[GET Home]]
-* [[GET Model Artifact]]
+* [[GET Model File]]
 * [[GET Model Browse]]
 * [[GET Model Design]]
 * [[GET Model Table Columns]]
