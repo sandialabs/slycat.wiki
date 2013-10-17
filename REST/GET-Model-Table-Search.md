@@ -1,12 +1,12 @@
 ### Description
 
-Used to retrieve rows from a table chunker that contain the specified values.  The query string is a comma-separated list of one-to-many column:value pairs.  The results will contain an array-of-arrays, one array containing matching rows for each column:value pair.  Note that searching across multiple columns is *not* performing a logical operation - each set of results is independent and may be completely disjoint.  It is left to the client to combine results in whatever fashion makes the most sense.
+Used to retrieve rows from a table artifact that contain the specified values.  The query string is a comma-separated list of one-to-many column:value pairs.  The results will contain an array-of-arrays, one array containing matching rows for each column:value pair.  Note that searching across multiple columns is *not* performing a logical operation - each set of results is independent and may be completely disjoint.  It is left to the client to combine results in whatever fashion makes the most sense.
 
 ### Requests
 
 #### Syntax
 
-    GET /workers/(wid)/table-chunker/search?query=...
+    GET /models/(mid)/artifact/(aid)/table-search?query=...
 
 #### Accepts
 
@@ -24,7 +24,7 @@ application/json
 
 The following request retrieves rows that contain the value "5" in column 1
 
-    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/search?query=1:5 HTTP/1.1
+    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-search?query=1:5 HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -49,6 +49,6 @@ The response will contain a set of "search" specifications that echo the request
 
 ### See Also
 
-* [[GET Table Chunker Metadata]]
-* [[GET Table Chunker Chunk]]
-* [[PUT Table Chunker Sort]]
+* [[GET Model Table Metadata]]
+* [[GET Model Table Chunk]]
+* [[GET Model Table Column]]
