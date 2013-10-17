@@ -1,8 +1,8 @@
 ### Description
 
-Used to retrieve array metadata from an array chunker - a worker that is responsible for providing interactive, incremental access to (extremely) large multidimensional arrays.
+Used to retrieve array metadata from a model array artifact - useful for providing interactive, incremental access to arbitrarily-large multidimensional arrays.
 
-An array underlying a chunker is modelled using one-to-many dimensions and one-to-many attributes.  Dimensions define the structure of "cells" in an array, while attributes are strongly-typed values that are defined for every cell within the array.  Thus, a linear algebra matrix would be represented as a 2D array with dimensions for row and column, with a single floating-point attribute to store the matrix values.  A collection of points in the plane might be stored as a 1D array with two attributes, one each for X and Y coordinates.  
+An array artifact is modelled using one-to-many dimensions and one-to-many attributes.  Dimensions define the structure of "cells" in an array, while attributes are strongly-typed values that are defined for every cell within the array.  Thus, a linear algebra matrix would be represented as a 2D array with dimensions for row and column, with a single floating-point attribute to store the matrix values.  A collection of points in the plane might be stored as a 1D array with two attributes, one each for X and Y coordinates.  
 
 The metadata for an array includes the name, type, and half-open range of coordinate values for each dimension in the array, plus the name and type of each attribute.
 
@@ -10,7 +10,7 @@ The metadata for an array includes the name, type, and half-open range of coordi
 
 #### Syntax
 
-    GET /workers/(wid)/array-chunker/metadata
+    GET /models/(mid)/artifacts/(aid)/array-metadata
 
 ### Responses
 
@@ -22,7 +22,7 @@ application/json
 
 #### Sample Request
 
-    GET /workers/e97077e27af141d6a06f17c9eed6c17a/array-chunker/metadata HTTP/1.1
+    GET /models/e97077e27af141d6a06f17c9eed6c17a/artifacts/canonical-variables/array-metadata HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -49,4 +49,4 @@ application/json
 
 ### See Also
 
-* [[GET Array Chunker Chunk]]
+* [[GET Model Array Chunk]]
