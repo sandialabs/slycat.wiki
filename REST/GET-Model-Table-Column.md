@@ -6,7 +6,7 @@ Used to retrieve a column (subset of rows) from a table chunker.  Data is return
 
 #### Syntax
 
-    GET /workers/(wid)/table-chunker/column?rows=...&column=...&byteorder=
+    GET /models/(mid)/artifact/(aid)/table-column?rows=...&column=...&byteorder=
 
 #### Accepts
 
@@ -24,7 +24,7 @@ application/octet-stream
 
 The following request retrieves rows [0, 12) from column 0 in little-endian order:
 
-    GET /workers/43458f5f643a49d2af0927d006f85610/table-chunker/chunk?rows=0-12&column=0&byteorder=little HTTP/1.1
+    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-column?rows=0-12&column=0&byteorder=little HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -45,11 +45,10 @@ The following request retrieves rows [0, 12) from column 0 in little-endian orde
 
 The following request retrieves rows [0, 10), 15, 16, and 17 from column 5 in big-endian order:
 
-    GET /workers/(wid)/table-chunker/column?rows=0-10,15,16,17&column=5&byteorder=big
+    GET /models/(mid)/artifacts/(aid)/table-column?rows=0-10,15,16,17&column=5&byteorder=big
 
 ### See Also
 
-* [[GET Table Chunker Chunk]]
-* [[GET Table Chunker Metadata]]
-* [[GET Table Chunker Search ]]
-* [[PUT Table Chunker Sort]]
+* [[GET Model Table Metadata]]
+* [[GET Model Table Chunk]]
+* [[GET Model Table Search]]
