@@ -1,12 +1,13 @@
 ### Description
 
-Used to retrieve metadata from a table artifact - for providing interactive, incremental access to extremely large tables.
+Used to retrieve metadata from a table artifact - for providing interactive, incremental access to extremely large tables.  The caller may optionally specify the name of an "index" column to be appended to the table, which will contain a zero-based index for each row.
 
 ### Requests
 
 #### Syntax
 
     GET /models/(mid)/artifact/(aid)/table-metadata
+    GET /models/(mid)/artifact/(aid)/table-metadata?index=...
 
 ### Responses
 
@@ -18,7 +19,7 @@ application/json
 
 #### Sample Request
 
-    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-metadata HTTP/1.1
+    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-metadata?index=Index HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
