@@ -55,8 +55,6 @@
 
 **Deprecated Request Types:**
 
-* [[GET Array Chunker Chunk]]
-* [[GET Array Chunker Metadata]]
 * [[GET Model Table Columns]]
 * [[GET Table Chunker Chunk]]
 * [[GET Table Chunker Column]]
