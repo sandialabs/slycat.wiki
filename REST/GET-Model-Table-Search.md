@@ -6,7 +6,7 @@ Used to retrieve rows from a table artifact that contain the specified values.  
 
 #### Syntax
 
-    GET /models/(mid)/artifact/(aid)/table-search?query=...
+    GET /models/(mid)/artifact/(aid)/table-search?index=...&query=...
 
 #### Accepts
 
