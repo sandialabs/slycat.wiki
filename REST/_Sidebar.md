@@ -19,7 +19,6 @@
 * [[GET Model Design]]
 * [[GET Model File]]
 * [[GET Model Table Chunk]]
-* [[GET Model Table Column]]
 * [[GET Model Table Metadata]]
 * [[GET Model Table Search]]
 * [[GET Model]]
