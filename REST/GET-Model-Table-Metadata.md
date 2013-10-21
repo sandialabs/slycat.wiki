@@ -45,5 +45,4 @@ application/json
 ### See Also
 
 * [[GET Model Table Chunk]]
-* [[GET Model Table Column]]
 * [[GET Model Table Search]]
