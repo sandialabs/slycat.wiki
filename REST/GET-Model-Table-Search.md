@@ -51,4 +51,3 @@ The response will contain a set of "search" specifications that echo the request
 
 * [[GET Model Table Metadata]]
 * [[GET Model Table Chunk]]
-* [[GET Model Table Column]]
