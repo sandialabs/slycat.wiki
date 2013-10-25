@@ -45,4 +45,4 @@ application/json
 ### See Also
 
 * [[GET Model Table Chunk]]
-* [[GET Model Table Search]]
+* [[GET Model Table Row Indices]]
