@@ -34,7 +34,7 @@ The following request retrieves the indices for rows 0-100 if column 5 is sorted
 
 #### Sample Response
 
-The response will contain a set of "indices" that echo the requested range, and a set of "sorted-indices" containing the corresponding rows.
+The response will contain a set of "rows" that echo the requested range, and a set of "sorted-rows" containing the corresponding rows.
 
     HTTP/1.1 200 OK
     Date: Tue, 30 Apr 2013 21:47:49 GMT
@@ -43,8 +43,8 @@ The response will contain a set of "indices" that echo the requested range, and 
     Server: CherryPy/3.2.2
     
     {
-      "indices": [ [0, 1, 2, 3, ... 99] ],
-      "sorted-indices": [ [10, 12, 3, 4, ... 73] ]
+      "rows": [ [0, 1, 2, 3, ... 99] ],
+      "sorted-rows": [ [10, 12, 3, 4, ... 73] ]
     }
 
 ### See Also
