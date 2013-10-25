@@ -6,7 +6,7 @@ Used to convert unsorted table artifact row indices into sorted row indices.  Th
 
 #### Syntax
 
-    GET /models/(mid)/artifact/(aid)/table-sort-rank?rows=...&index=...&sort=...
+    GET /models/(mid)/artifact/(aid)/table-sort-rank?rows=...&index=...&sort=...&byteorder=...
 
 #### Accepts
 
@@ -16,7 +16,7 @@ Query string.
 
 #### Returns
 
-application/json
+application/octet-stream
 
 ### Examples
 
@@ -42,10 +42,7 @@ The response will contain a set of "rows" that echo the requested range, and a s
     Content-Type: application/json
     Server: CherryPy/3.2.2
     
-    {
-      "rows": [ [0, 1, 2, 3, ... 99] ],
-      "sorted-rows": [ [10, 12, 3, 4, ... 73] ]
-    }
+    ...
 
 ### See Also
 
