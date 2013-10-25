@@ -53,4 +53,4 @@ The following request retrieves rows [0, 10), 15, 16, and 17 and columns [2, 5) 
 ### See Also
 
 * [[GET Model Table Metadata]]
-* [[GET Model Table Search]]
+* [[GET Model Table Row Indices]]
