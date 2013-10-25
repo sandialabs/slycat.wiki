@@ -6,7 +6,7 @@ Used to convert unsorted table artifact row indices into sorted row indices.  Th
 
 #### Syntax
 
-    GET /models/(mid)/artifact/(aid)/table-row-indices?rows=...&sort=...
+    GET /models/(mid)/artifact/(aid)/table-row-indices?rows=...&index=...&sort=...
 
 #### Accepts
 
