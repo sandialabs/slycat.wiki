@@ -20,7 +20,7 @@
 * [[GET Model File]]
 * [[GET Model Table Chunk]]
 * [[GET Model Table Metadata]]
-* [[GET Model Table Search]]
+* [[GET Model Table Row Indices]]
 * [[GET Model]]
 * [[GET Project Design]]
 * [[GET Project Models]]
