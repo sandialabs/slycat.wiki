@@ -1,12 +1,12 @@
 ### Description
 
-Used to retrieve metadata from a table artifact - for providing interactive, incremental access to extremely large tables.  The metadata for the table describes the number of rows and columns in the table, the name and datatype of each column, and the minimum and maximum values in each column.  If the caller specifies a name using the optional "index" query parameter in the request, the response will be adjusted to include an additional index column with the given name and zero-based row indices.
+Used to retrieve metadata from a table artifact - for providing interactive, incremental access to extremely large tables.  The metadata for the table describes the number of rows and columns in the table, the name and datatype of each column, and the minimum and maximum values in each column.  If the caller specifies a name using the optional "generate_index" query parameter in the request, the response will be adjusted to include an additional index column with the given name and zero-based row indices.
 
 ### Requests
 
 #### Syntax
 
-    GET /models/(mid)/artifact/(aid)/table-metadata?index=...
+    GET /models/(mid)/artifact/(aid)/table-metadata?generate_index=...
 
 ### Responses
 
@@ -18,7 +18,7 @@ application/json
 
 #### Sample Request
 
-    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-metadata?index=Index HTTP/1.1
+    GET /models/43458f5f643a49d2af0927d006f85610/artifacts/data-table/table-metadata?generate_index=Index HTTP/1.1
     Host: localhost:8092
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
