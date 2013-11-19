@@ -47,7 +47,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 * Build hdf5 1.8.12 from source with threadsafe support enabled, installing it in ~/install/hdf5:
 
-        $ ./configure --prefix=/home/slycat/install/hdf5 --enable-threadsafe
+        $ ./configure --prefix=/home/slycat/install/hdf5 --enable-threadsafe --with-pthread=/usr
         $ make install
 
 * Build Python 2.7 from source, installing it in ~/install/python:
