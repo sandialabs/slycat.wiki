@@ -36,6 +36,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ yum install gcc-c++
         $ yum install libpng-devel
         $ yum install chromium
+        $ yum install pth-devel
 
 * Start the CouchDB service and set it up to start automatically at boot:
 
