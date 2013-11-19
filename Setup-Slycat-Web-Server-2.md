@@ -36,7 +36,6 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ yum install gcc-c++
         $ yum install libpng-devel
         $ yum install chromium
-        $ yum install hdf5-devel
 
 * Start the CouchDB service and set it up to start automatically at boot:
 
@@ -45,10 +44,14 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 ### As user "slycat":
 
+* Build hdf5 1.8.12 from source with threadsafe support enabled, installing it in ~/install/hdf5:
+
+        $ ./configure --prefix=/home/slycat/install/hdf5 --enable-threadsafe
+        $ make install
+
 * Build Python 2.7 from source, installing it in ~/install/python:
 
         $ ./configure --prefix=/home/slycat/install/python --enable-shared
-        $ make
         $ make install
 
 * Add `export PATH=~/install/python/bin:$PATH` to ~/.bashrc
