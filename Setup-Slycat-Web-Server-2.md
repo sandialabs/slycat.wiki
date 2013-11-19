@@ -79,7 +79,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ pip install python-ldap
         $ pip install Pyro4
         $ pip install nose
-        $ pip install h5py
+        CFLAGS="-I/home/slycat/install/hdf5/include" $ pip install h5py
 
 * Clone the Slycat repo into ~/src:
 
