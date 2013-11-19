@@ -55,7 +55,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ ./configure --prefix=/home/slycat/install/python --enable-shared
         $ make install
 
-* Add `export PATH=~/install/python/bin:$PATH` to ~/.bashrc
+* Add `export PATH=~/install/hdf5/bin:~/install/python/bin:$PATH` to ~/.bashrc
 * Add `export LD_LIBRARY_PATH=~/install/hdf5/lib:~/install/python/lib:$LD_LIBRARY_PATH` to ~/.bashrc
 * Verify that the above environment takes effect in your shell before proceeding.
 * Install Python setuptools:
