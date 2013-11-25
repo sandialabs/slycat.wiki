@@ -33,5 +33,5 @@ Deletes a project and all its models.
 
 ### See Also
 
-* [[POST Projects]]
 * [[GET Project]]
+* [[PUT Project]]
