@@ -46,7 +46,6 @@
 * [[POST Project Models]]
 * [[POST Projects]]
 * [[POST Workers]]
-* [[PUT Model Remote Connection]]
 * [[PUT Model]]
 * [[PUT Project]]
 * [[PUT Worker]]
