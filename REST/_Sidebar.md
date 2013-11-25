@@ -10,7 +10,6 @@
 
 * [[DELETE Model]]
 * [[DELETE Project]]
-* [[DELETE Worker]]
 * [[GET Bookmark]]
 * [[GET Home]]
 * [[GET Model Array Chunk]]
