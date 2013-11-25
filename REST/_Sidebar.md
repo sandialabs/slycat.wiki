@@ -16,6 +16,7 @@
 * [[GET Model Array Metadata]]
 * [[GET Model Design]]
 * [[GET Model File]]
+* [[GET Models Progress]]
 * [[GET Model]]
 * [[GET Model Table Chunk]]
 * [[GET Model Table Metadata]]
@@ -50,7 +51,6 @@
 
 **Deprecated Request Types:**
 
-* [[GET Table Chunker Chunk]]
 * [[GET Table Chunker Column]]
 * [[GET Table Chunker Metadata]]
 * [[GET Table Chunker Search]]
