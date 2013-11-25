@@ -1,6 +1,5 @@
-
 ### GET /models/(mid)/design
 
 Returns: text/html
 
-Description: Displays model data.
+Description: Displays internal model data.
