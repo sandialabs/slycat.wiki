@@ -1,5 +1,19 @@
-### GET /projects/(pid)/design
+### Description
 
-Returns: text/html
+Displays internal project data, typically for debugging purposes.
 
-Description: Displays project data.
+### Requests
+
+#### Syntax
+
+    GET /projects/(pid)/design
+
+### Responses
+
+#### Returns
+
+text/html
+
+### See Also
+
+* [[GET Project]]
