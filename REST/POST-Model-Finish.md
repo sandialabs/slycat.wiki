@@ -1,6 +1,6 @@
 ### Description
 
-Finalize creation of a table.
+Finalize creation of a model.
 
 ### Requests
 
