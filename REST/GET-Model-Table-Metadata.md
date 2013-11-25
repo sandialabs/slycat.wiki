@@ -1,6 +1,6 @@
 ### Description
 
-Used to retrieve metadata from a table artifact - for providing interactive, incremental access to extremely large tables.  The metadata for the table describes the number of rows and columns in the table, the name and datatype of each column, and the minimum and maximum values in each column.  If the caller specifies a name using the optional "index" query parameter in the request, the response will be adjusted to include an additional index column with the given name and zero-based row indices.
+Used to retrieve metadata from a 1D array artifact.  The metadata for the table describes the number of rows and columns in the table, the name and datatype of each column, and the minimum and maximum values in each column.  If the caller specifies a name using the optional "index" query parameter in the request, the response will be adjusted to include an additional index column with the given name and zero-based row indices.
 
 ### Requests
 
@@ -45,4 +45,5 @@ application/json
 ### See Also
 
 * [[GET Model Table Chunk]]
-* [[GET Model Table Row Indices]]
+* [[GET Model Table Sorted Indices]]
+* [[GET Model Table Unsorted Indices]]
