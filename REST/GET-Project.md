@@ -46,6 +46,5 @@ text/html, application/json
 
 ### See Also
 
-* [[POST Projects]]
-* [[GET Projects]]
+* [[PUT Project]]
 * [[DELETE Project]]
