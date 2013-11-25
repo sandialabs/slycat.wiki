@@ -1,4 +1,4 @@
-### GET /models/(mid)/file/(name)
+### GET /models/(mid)/artifacts/(aid)/file
 
 Returns: */*
 
