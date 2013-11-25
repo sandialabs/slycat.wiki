@@ -27,7 +27,11 @@ application/json
     content-type: application/json
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     
-    {"acl": {"administrators": [{"user": "slycat"}], "writers": [{"user": "foo"}], "readers": [{"user": "bar"}]}, "name": "modified-project", "description": "My modified project."}
+    {
+      "acl": {"administrators": [{"user": "slycat"}], "writers": [{"user": "foo"}], "readers": [{"user": "bar"}]},
+      "name": "modified-project",
+      "description": "My modified project."
+    }
 
 #### Sample Response
 
