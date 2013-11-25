@@ -33,4 +33,25 @@ text/html, application/json
     Content-Type: application/json
     Server: CherryPy/3.2.2
     
-    [{"description": "", "created": "2013-11-25T20:35:58.955499", "_rev": "1-a4332c471d456db74398dd8ac20f8a61", "creator": "slycat", "acl": {"administrators": [{"user": "slycat"}], "writers": [], "readers": []}, "_id": "dbaf026f919620acbf2e961ad732433d", "type": "project", "name": "bar"}, {"description": "", "created": "2013-11-25T20:35:58.886682", "_rev": "1-99142f0b92a93266b9930914808fb286", "creator": "slycat", "acl": {"administrators": [{"user": "slycat"}], "writers": [], "readers": []}, "_id": "dbaf026f919620acbf2e961ad7324011", "type": "project", "name": "foo"}]
+    [
+      {
+        "description": "",
+        "created": "2013-11-25T20:35:58.955499",
+        "_rev": "1-a4332c471d456db74398dd8ac20f8a61",
+        "creator": "slycat",
+        "acl": {"administrators": [{"user": "slycat"}], "writers": [], "readers": []},
+        "_id": "dbaf026f919620acbf2e961ad732433d",
+        "type": "project",
+        "name": "bar"
+     },
+     {
+        "description": "",
+        "created": "2013-11-25T20:35:58.886682",
+        "_rev": "1-99142f0b92a93266b9930914808fb286",
+        "creator": "slycat",
+        "acl": {"administrators": [{"user": "slycat"}], "writers": [], "readers": []},
+        "_id": "dbaf026f919620acbf2e961ad7324011",
+        "type": "project",
+        "name": "foo"
+     }
+   ]
