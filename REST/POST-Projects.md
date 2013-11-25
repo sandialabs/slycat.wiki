@@ -1,6 +1,8 @@
 ### Description
 
-Creates a new project.  The caller *must* supply a human-readable project name and access control list (ACL).  The caller *may* supply a human readable project description.  The results will contain the ID of the newly-created project.
+Creates a new project.  The caller *must* supply a human-readable project name.  The caller *may* supply a human readable project description and/or access control list (ACL).  The results will contain the ID of the newly-created project.
+
+If an ACL is not specified, the project will have a default ACL with the project administrator set to the user creating the project, and no project readers or writers.
 
 ### Requests
 
