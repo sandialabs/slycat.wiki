@@ -47,5 +47,6 @@ application/json
 
 ### See Also
 
+* [[GET Projects]]
 * [[GET Project]]
 * [[DELETE Project]]
