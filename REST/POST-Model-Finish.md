@@ -38,4 +38,5 @@ Finalize creation of a model.
 
 * [[POST Project Models]]
 * [[GET Model]]
+* [[PUT Model]]
 * [[DELETE Model]]
