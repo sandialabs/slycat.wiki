@@ -1,6 +1,6 @@
 ### Description
 
-Modifies a project.
+Modifies a project.  Callers may use PUT to specify a new name, description, or access control list (ACL) for the project.
 
 ### Requests
 
