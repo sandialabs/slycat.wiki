@@ -1,6 +1,6 @@
 ### Description
 
-Used to retrieve a chunk (subset of rows and columns) from a table artifact.  Data is returned as an array-of-arrays containing column-oriented data, one array for each column specified in the request.   Both rows and columns may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results (both rows and columns) always matches the order of rows and columns in the request.  Out-of-range rows or columns are ignored, in which case the results will still contain in-range data.  If the caller specifies a name using the optional "index" query parameter in the request, the response will be adjusted to include an additional index column with the given name and zero-based row indices.  The optional "sort" query parameter can be used to return the results in sorted order.
+Used to retrieve a chunk (subset of rows and columns) from a 1D array artifact.  Data is returned as a JSON array-of-arrays containing column-oriented data, one array for each column specified in the request.   Both rows and columns may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results (both rows and columns) always matches the order of rows and columns in the request.  Out-of-range rows or columns are ignored, in which case the results will still contain in-range data.  If the caller specifies a name using the optional "index" query parameter in the request, the response will be adjusted to include an additional index column with the given name and zero-based row indices.  The optional "sort" query parameter can be used to return the results in sorted order.
 
 ### Requests
 
@@ -53,4 +53,5 @@ The following request retrieves rows [0, 10), 15, 16, and 17 and columns [2, 5) 
 ### See Also
 
 * [[GET Model Table Metadata]]
-* [[GET Model Table Row Indices]]
+* [[GET Model Table Sorted Indices]]
+* [[GET Model Table Unsorted Indices]]
