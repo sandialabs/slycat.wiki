@@ -1,6 +1,6 @@
 ### Description
 
-Creates a new project.  The caller *must* supply a human-readable project name.  The caller *may* supply a human readable project description.  The results will contain the ID of the newly-created project.
+Creates a new project.  The caller *must* supply a human-readable project name and access control list (ACL).  The caller *may* supply a human readable project description.  The results will contain the ID of the newly-created project.
 
 ### Requests
 
