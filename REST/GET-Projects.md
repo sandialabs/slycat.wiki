@@ -1,36 +1,36 @@
-### GET /projects
+### Description
 
-Returns: text/html, application/json
+Returns the list of available projects.  The HTML representation provides the main Slycat user interface.
 
-Description: returns the list of available projects.  The HTML representation provides the main Slycat user interface.
+### Requests
 
-Sample response:
+#### Syntax
 
-    [
-      {
-        "_id": "86367006ab314c37b2454a6d21fb6cea",
-        "acl": "{\"administrators\": [{\"user\": \"slycat\"}], \"writers\": [], \"readers\": []}",
-        "created": "2013-02-11T15:56:57.049425",
-        "creator": "slycat",
-        "description": "",
-        "name": "Timeseries Model Test"
-      },
-      {
-        "_id": "04d0c37c3b16433f8a468fb7bc922c39",
-        "acl": "{\"administrators\": [{\"user\": \"slycat\"}], \"writers\": [], \"readers\": []}",
-        "created": "2013-02-11T15:56:49.737775",
-        "creator": "slycat",
-        "description": "",
-        "name": "CCA Model Test"
-      },
-      {
-        "_id": "7784eee7431844d29e8a3b60a3d65df5",
-        "acl": "{\"administrators\": [{\"user\": \"slycat\"}], \"writers\": [], \"readers\": []}",
-        "created": "2013-02-11T15:56:42.961382",
-        "creator": "slycat",
-        "description": "",
-        "name": "Generic Model Test"
-      }
-    ]
+    GET /projects
 
+### Responses
 
+#### Returns
+
+text/html, application/json
+
+### Examples
+
+#### Sample Request
+
+    GET /projects HTTP/1.1
+    Host: localhost:8093
+    Authorization: Basic c2x5Y2F0OnNseWNhdA==
+    Accept-Encoding: gzip, deflate, compress
+    accept: application/json
+    User-Agent: python-requests/1.2.3 CPython/2.7.5 Linux/2.6.32-358.23.2.el6.x86_64
+
+#### Sample Response
+
+    HTTP/1.1 200 OK
+    Date: Mon, 25 Nov 2013 20:35:59 GMT
+    Content-Length: 570
+    Content-Type: application/json
+    Server: CherryPy/3.2.2
+    
+    [{"description": "", "created": "2013-11-25T20:35:58.955499", "_rev": "1-a4332c471d456db74398dd8ac20f8a61", "creator": "slycat", "acl": {"administrators": [{"user": "slycat"}], "writers": [], "readers": []}, "_id": "dbaf026f919620acbf2e961ad732433d", "type": "project", "name": "bar"}, {"description": "", "created": "2013-11-25T20:35:58.886682", "_rev": "1-99142f0b92a93266b9930914808fb286", "creator": "slycat", "acl": {"administrators": [{"user": "slycat"}], "writers": [], "readers": []}, "_id": "dbaf026f919620acbf2e961ad7324011", "type": "project", "name": "foo"}]
