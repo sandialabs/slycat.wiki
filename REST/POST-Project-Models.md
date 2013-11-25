@@ -1,6 +1,6 @@
 ### Description
 
-Creates a worker to add a new model to a project.
+Adds a new, empty model to a project.
 
 ### Requests
 
@@ -42,3 +42,9 @@ application/json
     Server: CherryPy/3.2.2
     
     {"id": "7f4b92c00af7465eb594a2ca77d0df91"}
+
+### See Also
+
+* [[POST Model Finish]]
+* [[GET Model]]
+* [[DELETE Model]]
