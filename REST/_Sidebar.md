@@ -30,7 +30,7 @@
 * [[GET User]]
 * [[GET Worker]]
 * [[GET Workers]]
-* [[POST Event]]
+* [[POST Events]]
 * [[POST Finish Model]]
 * [[POST Model Copy Inputs]]
 * [[POST Model Finish Table]]
