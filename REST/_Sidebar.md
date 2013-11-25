@@ -42,20 +42,3 @@
 * [[POST Projects]]
 * [[PUT Model]]
 * [[PUT Project]]
-
-**Deprecated Request Types:**
-
-* [[GET Table Chunker Search]]
-* [[PUT Table Chunker Sort]]
-* [[GET Worker]]
-* [[GET Workers]]
-* [[POST Model Finish Table]]
-* [[POST Model Finish Timeseries]]
-* [[POST Model Load Table]]
-* [[POST Model Send Table Rows]]
-* [[POST Model Send Timeseries Rows]]
-* [[POST Model Set Parameter]]
-* [[POST Model Start Table]]
-* [[POST Model Start Timeseries]]
-* [[POST Workers]]
-* [[PUT Worker]]
