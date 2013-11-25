@@ -24,7 +24,6 @@
 * [[GET Project Models]]
 * [[GET Project]]
 * [[GET Projects]]
-* [[GET Test Exception]]
 * [[GET Test]]
 * [[GET User]]
 * [[GET Worker]]
