@@ -1,6 +1,5 @@
 ### Description
 
-Used to retrieve table metadata from a table chunker - a worker that is responsible for providing interactive, incremental access to extremely large tables.
 
 ### Requests
 
@@ -44,6 +43,6 @@ application/json
 
 ### See Also
 
-* [[GET Table Chunker Search]]
-* [[GET Table Chunker Chunk]]
-* [[PUT Table Chunker Sort]]
+* [[GET Model Table Chunk]]
+* [[GET Model Table Metadata]]
+* [[GET Model Table Sorted Indices]]
