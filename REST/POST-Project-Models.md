@@ -31,7 +31,7 @@ application/json
     content-type: application/json
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     
-    {"model-type": "cca3", "description": "", "name": "Model", "marking": ""}
+    {"model-type": "generic", "description": "", "name": "Model", "marking": ""}
 
 #### Sample Response
 
@@ -41,4 +41,4 @@ application/json
     Content-Type: application/json
     Server: CherryPy/3.2.2
     
-    {"wid": "064435dca8644e269aa7c60a59621715", "id": "7f4b92c00af7465eb594a2ca77d0df91"}
+    {"id": "7f4b92c00af7465eb594a2ca77d0df91"}
