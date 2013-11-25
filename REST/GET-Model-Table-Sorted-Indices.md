@@ -1,7 +1,5 @@
 ### Description
 
-Used to retrieve a column (subset of rows) from a table chunker.  Data is returned as either a JSON array (for string columns) or a collection of binary bytes (for all other column types).  Bytes are returned in little-endian order by default, but may be returned in big-endian order if requested by the client.  The rows to return may be specified using arbitrary combinations of half-open ranges and individual indices.  The ordering of results always matches the order of rows.  Out-of-range rows are ignored, in which case the results will still contain in-range data.
-
 ### Requests
 
 #### Syntax
@@ -49,7 +47,6 @@ The following request retrieves rows [0, 10), 15, 16, and 17 from column 5 in bi
 
 ### See Also
 
-* [[GET Table Chunker Chunk]]
-* [[GET Table Chunker Metadata]]
-* [[GET Table Chunker Search ]]
-* [[PUT Table Chunker Sort]]
+* [[GET Model Table Chunk]]
+* [[GET Model Table Metadata]]
+* [[GET Model Table Unsorted Indices]]
