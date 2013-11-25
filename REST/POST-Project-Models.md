@@ -47,4 +47,5 @@ application/json
 
 * [[POST Model Finish]]
 * [[GET Model]]
+* [[PUT Model]]
 * [[DELETE Model]]
