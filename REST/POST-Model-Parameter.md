@@ -1,20 +1,16 @@
 ### Description
 
-Sets a name-value input artifact.  The value is a JSON expression and my be arbitrarily complex.
+Stores a model parameter (name / value pair) artifact.  The value is a JSON expression and may be arbitrarily complex.
 
 ### Requests
 
 #### Syntax
 
-    POST /workers/(wid)/model/set-parameter
+    POST /models/(mid)/parameters/(name)
 
 #### Accepts
 
 application/json
-
-#### Preconditions
-
-The parameter name cannot already be in-use.
 
 ### Responses
 
@@ -26,23 +22,25 @@ application/json
 
 #### Sample Request
 
-    POST /workers/064435dca8644e269aa7c60a59621715/model/set-parameter HTTP/1.1
-    Host: localhost:8092
-    Content-Length: 45
+    POST /models/1385a75dd2eb4faba884cefdd0b94a56/parameters/baz HTTP/1.1
+    Host: localhost:8093
+    Content-Length: 20
     Accept-Encoding: gzip, deflate, compress
     Accept: */*
-    User-Agent: python-requests/1.2.0 CPython/2.7.3 Linux/2.6.32-358.2.1.el6.x86_64
+    User-Agent: python-requests/1.2.3 CPython/2.7.5 Linux/2.6.32-358.23.2.el6.x86_64
     content-type: application/json
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     
-    {"name": "input-columns", "value": [0, 1, 2]}
+    {"value": [1, 2, 3]}
 
 #### Sample Response
 
     HTTP/1.1 200 OK
-    Date: Thu, 11 Apr 2013 21:30:16 GMT
+    Date: Mon, 25 Nov 2013 20:36:04 GMT
     Content-Length: 4
     Content-Type: application/json
     Server: CherryPy/3.2.2
     
     null
+
+### See Also
