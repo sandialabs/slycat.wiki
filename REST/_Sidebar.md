@@ -27,8 +27,6 @@
 * [[GET Project]]
 * [[GET Projects]]
 * [[GET User]]
-* [[GET Worker]]
-* [[GET Workers]]
 * [[POST Browse]]
 * [[POST Events]]
 * [[POST Finish Model]]
@@ -52,8 +50,7 @@
 
 **Deprecated Request Types:**
 
-* [[GET Table Chunker Column]]
-* [[GET Table Chunker Metadata]]
 * [[GET Table Chunker Search]]
 * [[PUT Table Chunker Sort]]
-
+* [[GET Worker]]
+* [[GET Workers]]
