@@ -10,4 +10,4 @@ Retrieves a file artifact from a model.  File artifacts are effectively binary b
 
 #### Returns
 
-    The content type of the file artifact, which could be anything.
+The content type of the file artifact, which could be anything.
