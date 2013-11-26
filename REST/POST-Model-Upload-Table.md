@@ -1,17 +1,22 @@
-### POST /workers/(wid)/model/load-table
+### Description
 
-Accepts: form/multipart
+Upload a table from the client into the model.
 
-Returns: application/json
+### Requests
 
-Description: Loads a table from the client into the model.
+#### Syntax
 
-Precondition: The table name cannot already be in-use.
+    POST /models/(mid)/upload-table/(name)
 
-Sample request:
+#### Accepts
+
+form/multipart
+
+### Examples
+
+#### Sample Request
 
     {
-      "name" : "MyTable",
       "nan-row-filtering" : true,
       "file" : <form/multipart file object>
     }
