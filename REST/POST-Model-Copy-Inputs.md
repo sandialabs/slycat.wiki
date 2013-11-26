@@ -1,16 +1,14 @@
-### POST /workers/(wid)/model/copy-model-inputs
+### Description
 
-Accepts: application/json
+Copies the input artifacts from one model to another.
 
-Returns: application/json
+### Requests
 
-Description: Copies the input artifacts from another model into this one.
+#### Syntax
 
-Preconditions: Both models must be part of the same project.
+    POST /models/(mid)/copy-inputs/(sid)
 
-Sample request:
+#### Preconditions
 
-    {
-      "mid" : "0bfb94cba9654faf904b6fe8b2aab603"
-    }
+Both models must be part of the same project.
 
