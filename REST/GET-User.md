@@ -1,10 +1,22 @@
-### GET /users/(uid)
+### Description
 
-Returns: application/json
+Used to retrieve directory information for a given user.
 
-Description: Used to retrieve directory information for the given user.
+### Requests
 
-Sample result:
+#### Syntax
+
+    GET /users/(uid)
+
+### Responses
+
+#### Returns
+
+application/json
+
+### Examples
+
+#### Sample Response
 
     {
       "email": "fred@example.com",
