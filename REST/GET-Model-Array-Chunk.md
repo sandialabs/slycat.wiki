@@ -44,6 +44,25 @@ application/octet-stream, application/json
     
     [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
+#### Sample Binary Request
+
+    GET /models/6706e78890884845b6c709572a140681/artifacts/test-array-set/arrays/0/attributes/0/chunk?ranges=0,10&byteorder=little HTTP/1.1
+    Host: localhost:8093
+    Authorization: Basic c2x5Y2F0OnNseWNhdA==
+    Accept-Encoding: gzip, deflate, compress
+    accept: application/octet-stream
+    User-Agent: python-requests/1.2.3 CPython/2.7.5 Linux/2.6.32-358.23.2.el6.x86_64
+
+#### Sample Binary Response
+
+    HTTP/1.1 200 OK
+    Date: Tue, 26 Nov 2013 16:40:04 GMT
+    Content-Length: 80
+    Content-Type: application/octet-stream
+    Server: CherryPy/3.2.2
+
+................................................................................
+
 ### See Also
 
 * [[GET Model Array Metadata]]
