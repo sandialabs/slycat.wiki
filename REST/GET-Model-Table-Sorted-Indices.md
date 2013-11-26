@@ -1,5 +1,7 @@
 ### Description
 
+Given a collection of row indices and a specific sort order, return the corresponding sorted row indices.
+
 ### Requests
 
 #### Syntax
