@@ -1,6 +1,16 @@
-### GET /projects/(pid)/models
+### Description
 
-Returns: application/json
+Returns a list of project models.
 
-Description: Returns a list of project models.
+### Requests
+
+#### Syntax
+
+    GET /projects/(pid)/models
+
+### Responses
+
+#### Returns
+
+application/json
 
