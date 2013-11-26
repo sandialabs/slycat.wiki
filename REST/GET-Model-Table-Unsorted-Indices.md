@@ -16,6 +16,8 @@ Query string.
 
 #### Returns
 
+application/json, application/octet-stream
+
 ### Examples
 
 #### Sample Request
