@@ -1,5 +1,19 @@
-### GET /models/(mid)/design
+### Description
 
-Returns: text/html
+Displays internal model data, typically for debugging purposes.
 
-Description: Displays internal model data.
+### Requests
+
+#### Syntax
+
+    GET /models/(mid)/design
+
+### Responses
+
+#### Returns
+
+text/html
+
+### See Also
+
+* [[GET Model]]
