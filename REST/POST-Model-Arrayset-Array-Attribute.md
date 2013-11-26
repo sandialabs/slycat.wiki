@@ -12,17 +12,11 @@ Upload a hypercube (slice) of data to be stored as an array attribute.
 
 multipart/form-data
 
-The request must contain a parameter "name" with the table name, and a file parameter "rows" containing the dense row information, stored in SciDB binary format.
+The request must contain a parameter "byteorder" with the endianness of the data, a parameter "ranges" containing the extents of the uploaded hypercube, and a file parameter "data" containing the array data in "C" (last coordinate varies fastest) order with the given endianness.
 
 #### Precondition
 
-The table must already have been started with [[POST Model Start Table]].
-
-### Responses
-
-#### Returns
-
-application/json
+The destination array must have already been created with [[POST Model Arrayset Array]].
 
 ### Examples
 
