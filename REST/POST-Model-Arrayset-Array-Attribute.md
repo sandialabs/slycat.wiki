@@ -60,4 +60,4 @@ The destination array must have already been created with [[POST Model Arrayset 
 ### See Also
 
 * [[POST Model Arrayset]]
-* [[POST Model Arraset Array]]
+* [[POST Model Arrayset Array]]
