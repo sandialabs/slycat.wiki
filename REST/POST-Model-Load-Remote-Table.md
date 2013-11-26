@@ -1,18 +1,27 @@
-### POST /workers/(wid)/model/load-remote-table
+### Description
 
-Accepts: application/json
+Loads a table from a remote host into the model.
 
-Returns: application/json
+### Requests
 
-Description: Loads a table from a remote host into the model.
+#### Syntax
 
-Precondition: A connection to the remote host must already exist.  The table name cannot already be in-use.
+    POST /models/(mid)/load-remote-table/(name)/users/(username)/hosts/(hostname)
 
-Sample request:
+#### Accepts
+
+application/json
+
+### Examples
+
+#### Sample Request
 
     {
-      "name" : "MyTable",
+      "password" : "slycat",
       "nan-row-filtering" : true,
       "path" : "/path/to/resource",
     }
 
+### See Also
+
+* [[POST Browse]]
