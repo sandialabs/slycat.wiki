@@ -1,12 +1,26 @@
-### POST /browse/users/(username)/hosts/(hostname)
+### Description
 
-Accepts: application/json
+Retrieves remote filesystem information.
 
-Returns: application/json
+### Requests
 
-Description: retrieves remote filesystem information.
+#### Syntax
 
-Sample request:
+    POST /browse/users/(username)/hosts/(hostname)
+
+#### Accepts
+
+application/json
+
+### Responses
+
+#### Returns
+
+application/json
+
+### Examples
+
+#### Sample Request
 
     POST /browse/users/fred/hosts/workstation
 
@@ -15,7 +29,7 @@ Sample request:
        path: "/home/fred"
     }
 
-Sample response:
+#### Sample Response
 
     {
       "path" : "/home/fred",
