@@ -6,7 +6,7 @@ Used to retrieve metadata from a 1D arrayset array artifact, optimized for use a
 
 #### Syntax
 
-    GET /models/(mid)/artifacts/(aid)/tables/(table)/metadata?index=...
+    GET /models/(mid)/tables/(aid)/arrays/(array)/metadata?index=...
 
 ### Responses
 
@@ -18,7 +18,7 @@ application/json
 
 #### Sample Request
 
-    GET /models/6b3c85df433e499e9680a135cabe3ab2/artifacts/test-array-set/tables/0/metadata HTTP/1.1
+    GET /models/6b3c85df433e499e9680a135cabe3ab2/tables/test-array-set/arrays/0/metadata HTTP/1.1
     Host: localhost:8093
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
