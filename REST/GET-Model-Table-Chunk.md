@@ -6,7 +6,7 @@ Used to retrieve a chunk (subset of rows and columns) from a 1D arrayset array a
 
 #### Syntax
 
-    GET /models/(mid)/artifacts/(aid)/tables/(array)/chunk?rows=...&columns=...&index=...&sort=...
+    GET /models/(mid)/tables/(aid)/arrays/(array)/chunk?rows=...&columns=...&index=...&sort=...
 
 #### Accepts
 
@@ -22,7 +22,7 @@ application/json
 
 #### Sample Request
 
-    GET /models/6b3c85df433e499e9680a135cabe3ab2/artifacts/test-array-set/tables/0/chunk?rows=0,1,2,3,4,5,6,7,8,9&columns=0 HTTP/1.1
+    GET /models/6b3c85df433e499e9680a135cabe3ab2/tables/test-array-set/arrays/0/chunk?rows=0,1,2,3,4,5,6,7,8,9&columns=0 HTTP/1.1
     Host: localhost:8093
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     Accept-Encoding: gzip, deflate, compress
@@ -49,7 +49,7 @@ application/json
 
 The following request retrieves rows [0, 10), 15, 16, and 17 and columns [2, 5) and 8:
 
-    GET /models/(mid)/artifacts/(aid)/tables/(arryay)chunk?rows=0-10,15,16,17&columns=2-5,8
+    GET /models/(mid)/tables/(aid)/arrays/(array)chunk?rows=0-10,15,16,17&columns=2-5,8
 
 ### See Also
 
