@@ -29,7 +29,6 @@
 * [[GET User]]
 * [[POST Browse]]
 * [[POST Events]]
-* [[POST Model Finish]]
 * [[POST Project Bookmarks]]
 * [[POST Project Models]]
 * [[POST Projects]]
