@@ -40,5 +40,7 @@ Clients should provide a JSON request body containing an arbitrary "value" and a
 
     HTTP/1.1 200 OK
     Date: Mon, 25 Nov 2013 20:36:04 GMT
+    Content-Length: 0
+    Content-Type: text/html;charset=utf-8
     Server: CherryPy/3.2.2
     
