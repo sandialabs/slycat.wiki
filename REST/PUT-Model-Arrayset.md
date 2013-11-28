@@ -12,6 +12,8 @@ Initialize an arrayset, a collection of zero-to-many arrays.
 
 application/json
 
+Clients must provide a JSON request body with a boolean "input" parameter.
+
 ### Examples
 
 #### Sample Request
@@ -25,7 +27,7 @@ application/json
     content-type: application/json
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     
-    {}
+    { input : true }
 
 #### Sample Response
 
