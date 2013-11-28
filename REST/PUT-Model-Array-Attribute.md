@@ -39,7 +39,7 @@ The destination array must have already been initialized with [[PUT Model Arrays
     Content-Disposition: form-data; name="ranges"; filename="ranges"
     Content-Type: application/octet-stream
     
-    [[0, 5]]
+    [ [0, 5] ]
     --573af150d64b4d70b35689f41c136ed3
     Content-Disposition: form-data; name="data"; filename="data"
     Content-Type: application/octet-stream
