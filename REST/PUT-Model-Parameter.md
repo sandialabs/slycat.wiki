@@ -6,7 +6,7 @@ Stores a model parameter (name / value pair) artifact.  The value is a JSON expr
 
 #### Syntax
 
-    POST /models/(mid)/parameters/(name)
+    PUT /models/(mid)/parameters/(name)
 
 #### Accepts
 
@@ -22,7 +22,7 @@ application/json
 
 #### Sample Request
 
-    POST /models/1385a75dd2eb4faba884cefdd0b94a56/parameters/baz HTTP/1.1
+    PUT /models/1385a75dd2eb4faba884cefdd0b94a56/parameters/baz HTTP/1.1
     Host: localhost:8093
     Content-Length: 20
     Accept-Encoding: gzip, deflate, compress
