@@ -1,12 +1,12 @@
 ### Description
 
-Upload a table from the client into the model.
+Upload a table from the client to the model.
 
 ### Requests
 
 #### Syntax
 
-    POST /models/(mid)/upload-table/(name)
+    PUT /models/(mid)/table/(name)
 
 #### Accepts
 
@@ -20,4 +20,3 @@ form/multipart
       "nan-row-filtering" : true,
       "file" : <form/multipart file object>
     }
-

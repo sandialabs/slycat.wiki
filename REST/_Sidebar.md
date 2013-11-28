@@ -32,7 +32,6 @@
 * [[POST Model Copy Inputs]]
 * [[POST Model Finish]]
 * [[POST Model Load Remote Table]]
-* [[POST Model Upload Table]]
 * [[POST Project Bookmarks]]
 * [[POST Project Models]]
 * [[POST Projects]]
@@ -41,4 +40,5 @@
 * [[PUT Model Arrayset Array]]
 * [[PUT Model Arrayset Array Attribute]]
 * [[PUT Model Parameter]]
+* [[PUT Model Table]]
 * [[PUT Project]]
