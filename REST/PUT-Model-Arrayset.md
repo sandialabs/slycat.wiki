@@ -37,5 +37,5 @@ application/json
 
 ### See Also
 
-* [[POST Model Arrayset Array]]
-* [[POST Model Arrayset Array Attribute]]
+* [[PUT Model Arrayset Array]]
+* [[PUT Model Arrayset Array Attribute]]
