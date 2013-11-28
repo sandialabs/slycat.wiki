@@ -6,7 +6,7 @@ Given a collection of row indices and a specific sort order, return the correspo
 
 #### Syntax
 
-    GET /models/(mid)/artifacts/(aid)/tables/(array)/sorted-indices?rows=...&index=...sort=...&byteorder=...
+    GET /models/(mid)/tables/(aid)/arrays/(array)/sorted-indices?rows=...&index=...sort=...&byteorder=...
 
 #### Accepts
 
