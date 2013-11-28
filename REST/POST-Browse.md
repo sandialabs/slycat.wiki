@@ -6,7 +6,7 @@ Retrieves remote filesystem information.
 
 #### Syntax
 
-    POST /browse/users/(username)/hosts/(hostname)
+    POST /browse
 
 #### Accepts
 
@@ -22,9 +22,11 @@ application/json
 
 #### Sample Request
 
-    POST /browse/users/fred/hosts/workstation
+    POST /browse
 
     {
+       username: "fred",
+       hostname: "fred-workstation",
        password: "foo",
        path: "/home/fred"
     }
@@ -34,7 +36,7 @@ application/json
     {
       "path" : "/home/fred",
       "names" : ["a.txt", "b.png", "c.csv", "subdir"],
-      "sizes" : [1264, 456730, 78005],
+      "sizes" : [1264, 456730, 78005, 0],
       "types' : ["f", "f", "f", "d"]
     }
 
