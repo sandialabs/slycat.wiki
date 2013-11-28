@@ -6,7 +6,7 @@ Initialize an arrayset, a collection of zero-to-many arrays.
 
 #### Syntax
 
-    POST /models/(mid)/array-sets/(name)
+    PUT /models/(mid)/array-sets/(name)
 
 #### Accepts
 
@@ -16,7 +16,7 @@ application/json
 
 #### Sample Request
 
-    POST /models/6f48db3de2b6416091d31e93814a22ae/array-sets/test-array-set HTTP/1.1
+    PUT /models/6f48db3de2b6416091d31e93814a22ae/array-sets/test-array-set HTTP/1.1
     Host: localhost:8093
     Content-Length: 2
     Accept-Encoding: gzip, deflate, compress
