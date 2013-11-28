@@ -6,7 +6,7 @@ Adds an array to an arrayset, ready to upload data.
 
 #### Syntax
 
-    POST /models/(mid)/array-sets/(name)/arrays/(array)
+    PUT /models/(mid)/array-sets/(name)/arrays/(array)
 
 #### Accepts
 
@@ -14,7 +14,7 @@ application/json
 
 #### Preconditions
 
-The named array set must already have been created with [[POST Model Arrayset]].
+The named array set must already have been created with [[PUT Model Arrayset]].
 
 ### Responses
 
@@ -26,7 +26,7 @@ application/json
 
 #### Sample Request
 
-    POST /models/6f48db3de2b6416091d31e93814a22ae/array-sets/test-array-set/arrays/0 HTTP/1.1
+    PUT /models/6f48db3de2b6416091d31e93814a22ae/array-sets/test-array-set/arrays/0 HTTP/1.1
     Host: localhost:8093
     Content-Length: 203
     Accept-Encoding: gzip, deflate, compress
@@ -56,5 +56,5 @@ application/json
 
 ### See Also
 
-* [[POST Model Arrayset]]
-* [[POST Model Arrayset Array Attribute]]
+* [[PUT Model Arrayset]]
+* [[PUT Model Arrayset Array Attribute]]
