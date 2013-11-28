@@ -31,7 +31,6 @@
 * [[POST Events]]
 * [[POST Model Copy Inputs]]
 * [[POST Model Finish]]
-* [[POST Model Load Remote Table]]
 * [[POST Project Bookmarks]]
 * [[POST Project Models]]
 * [[POST Projects]]
