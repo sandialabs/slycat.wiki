@@ -12,7 +12,7 @@ Stores a model parameter (name / value pair) artifact.  The value is a JSON expr
 
 application/json
 
-Clients should provide a JSON request body containing an arbitrary "value" and a boolean "input" parameter.
+Clients must provide a JSON request body containing an arbitrary "value" and a boolean "input" parameter.
 
 ### Responses
 
