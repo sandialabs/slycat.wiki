@@ -1,6 +1,6 @@
 ### Description
 
-Start incremental creation of an arrayset, a collection of zero-to-many arrays.
+Initialize an arrayset, a collection of zero-to-many arrays.
 
 ### Requests
 
