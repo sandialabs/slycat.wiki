@@ -14,7 +14,7 @@ application/json
 
 #### Preconditions
 
-The named array set must already have been created with [[PUT Model Arrayset]].
+The named array set must already have been initialized with [[PUT Model Arrayset]].
 
 ### Responses
 
