@@ -6,7 +6,7 @@ Upload a hypercube (slice) of data to be stored as an array attribute.
 
 #### Syntax
 
-    POST /models/(mid)/array-sets/(name)/arrays/(array)/attributes/(attribute)
+    PUT /models/(mid)/array-sets/(name)/arrays/(array)/attributes/(attribute)
 
 #### Accepts
 
@@ -16,13 +16,13 @@ The request must contain a parameter "byteorder" with the endianness of the data
 
 #### Precondition
 
-The destination array must have already been created with [[POST Model Arrayset Array]].
+The destination array must have already been initialized with [[PUT Model Arrayset Array]].
 
 ### Examples
 
 #### Sample Request
 
-    POST /models/25f1cdb62c34465286cecbaeccc1460d/array-sets/test-array-set/arrays/0/attributes/0 HTTP/1.1
+    PUT /models/25f1cdb62c34465286cecbaeccc1460d/array-sets/test-array-set/arrays/0/attributes/0 HTTP/1.1
     Host: localhost:8093
     Content-Length: 470
     Accept-Encoding: gzip, deflate, compress
@@ -59,5 +59,5 @@ The destination array must have already been created with [[POST Model Arrayset 
 
 ### See Also
 
-* [[POST Model Arrayset]]
-* [[POST Model Arrayset Array]]
+* [[PUT Model Arrayset]]
+* [[PUT Model Arrayset Array]]
