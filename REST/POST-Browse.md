@@ -36,7 +36,7 @@ application/json
     {
       "path" : "/home/fred",
       "names" : ["a.txt", "b.png", "c.csv", "subdir"],
-      "sizes" : [1264, 456730, 78005, 0],
+      "sizes" : [1264, 456730, 78005, 4096],
       "types' : ["f", "f", "f", "d"]
     }
 
