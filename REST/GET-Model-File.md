@@ -6,7 +6,7 @@ Retrieves a file artifact from a model.  File artifacts are effectively binary b
 
 #### Syntax
 
-    GET /models/(mid)/artifacts/(aid)/file
+    GET /models/(mid)/files/(aid)
 
 #### Returns
 
