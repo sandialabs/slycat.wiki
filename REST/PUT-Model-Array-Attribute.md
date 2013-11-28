@@ -60,4 +60,4 @@ The destination array must have already been initialized with [[PUT Model Arrays
 ### See Also
 
 * [[PUT Model Arrayset]]
-* [[PUT Model Arrayset Array]]
+* [[PUT Model Array]]
