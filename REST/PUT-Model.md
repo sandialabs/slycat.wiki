@@ -1,6 +1,9 @@
 ### Description
 
-Modifies a model.  Callers may change the model name, change the model description, or set the model state to "closed".
+Modifies a model.  Callers may change the model name, change the model description, or change the model state (with limitations).  Allowed model state transitions are:
+
+* waiting -> running
+* finished -> closed
 
 ### Requests
 
