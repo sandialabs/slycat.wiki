@@ -18,8 +18,6 @@ Clients should provide a JSON request body containing an arbitrary "value" and a
 
 #### Returns
 
-application/json
-
 ### Examples
 
 #### Sample Request
