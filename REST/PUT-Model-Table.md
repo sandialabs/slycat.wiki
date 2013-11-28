@@ -1,6 +1,8 @@
 ### Description
 
 Upload a table, either from the client to the model or a remote host to the model over SSH.
+To upload a file from the client, specify a single parameter "file" with the file contents.
+To upload a remote file, specify parameters "username", "hostname", "password", and "path".
 
 ### Requests
 
@@ -12,7 +14,6 @@ Upload a table, either from the client to the model or a remote host to the mode
 
 form/multipart
 
-To upload a file from the client, specify a single parameter "file" with the file contents.
+### See Also
 
-To upload a remote file, specify parameters "username", "hostname", "password", and "path".
-
+* [[POST Browse]]
