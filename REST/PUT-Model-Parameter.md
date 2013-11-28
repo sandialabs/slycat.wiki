@@ -12,6 +12,8 @@ Stores a model parameter (name / value pair) artifact.  The value is a JSON expr
 
 application/json
 
+Clients should provide a JSON request body containing an arbitrary "value" and a boolean "input" parameter.
+
 ### Responses
 
 #### Returns
@@ -31,15 +33,14 @@ application/json
     content-type: application/json
     Authorization: Basic c2x5Y2F0OnNseWNhdA==
     
-    {"value": [1, 2, 3]}
+    {
+      value : [1, 2, 3],
+      input : true
+    }
 
 #### Sample Response
 
     HTTP/1.1 200 OK
     Date: Mon, 25 Nov 2013 20:36:04 GMT
-    Content-Length: 4
-    Content-Type: application/json
     Server: CherryPy/3.2.2
     
-    null
-
