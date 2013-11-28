@@ -6,7 +6,7 @@ Given a collection of sorted row indices and a specific sort order, return the c
 
 #### Syntax
 
-    GET /models/(mid)/artifacts/(aid)/tables/(array)/unsorted-indices?rows=...&index=...sort=...&byteorder=...
+    GET /models/(mid)/tables/(aid)/arrays/(array)/unsorted-indices?rows=...&index=...sort=...&byteorder=...
 
 #### Accepts
 
