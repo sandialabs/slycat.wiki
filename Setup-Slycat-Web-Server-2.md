@@ -1,10 +1,10 @@
 ### General
 
-Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how we setup the Slycat Web Server when we build the a custom Slycat virtual machine.  It's intended as a reference for advanced users who are interested in setting-up Slycat Web Server on their own hardware.  
+Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how we setup the Slycat Web Server when we build the a custom Slycat virtual machine.  It's intended as a guide for advanced users who are interested in setting-up Slycat Web Server on their own hardware.  
 
 ### Create the Virtual Machine
 
-* We used VirtualBox to create a new VM and installed CentOS 6.4 64-bit as the OS.
+* We used VirtualBox to create a new VM and installed CentOS 6.5 64-bit as the OS.
 
 ### As user root:
 
