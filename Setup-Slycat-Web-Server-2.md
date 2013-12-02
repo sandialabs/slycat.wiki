@@ -87,7 +87,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 * Add `export PYTHONPATH=~/src/slycat/packages:$PYTHONPATH` to ~/.bashrc
 
-* Configure the couchdb and scidb databases for use with Slycat:
+* Configure the couchdb database for use with Slycat:
 
         $ cd src/slycat/web-server
         $ python slycat-couchdb-setup.py
