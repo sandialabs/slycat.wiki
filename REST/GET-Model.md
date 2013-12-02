@@ -58,6 +58,5 @@ text/html, application/json
 ### See Also
 
 * [[POST Project Models]]
-* [[POST Model Finish]]
 * [[PUT Model]]
 * [[DELETE Model]]
