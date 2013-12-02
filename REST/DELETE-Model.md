@@ -30,7 +30,6 @@ Deletes a model and all its artifacts.
 ### See Also
 
 * [[POST Project Models]]
-* [[POST Model Finish]]
 * [[GET Model]]
 * [[PUT Model]]
 
