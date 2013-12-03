@@ -9,6 +9,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 ### As user root:
 
 * Add a "slycat" user.
+* Add the slycat user to group wheel and allow group wheel to use sudo.
 * Setup the EPEL respository:
 
         $ wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
