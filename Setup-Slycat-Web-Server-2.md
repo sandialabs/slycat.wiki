@@ -5,7 +5,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 ### Create the Virtual Machine
 
 * We used VirtualBox to create a new VM and installed CentOS 6.5 64-bit as the OS.
-** The VM should have at least 2 CPUs, and use SCSI instead of SATA as the disk controller.
+* The VM should have at least 2 CPUs, and use SCSI instead of SATA as the disk controller.
 
 ### As user root:
 
