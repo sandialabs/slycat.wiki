@@ -100,3 +100,5 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
         $ cd src/slycat/web-server
         $ python slycat-couchdb-setup.py
+
+* Set the Firefox and Chromium startup pages to http://localhost:8092
