@@ -6,7 +6,7 @@ Upload a table, either from the client to the model or a remote host to the mode
 
 #### Syntax
 
-    PUT /models/(mid)/table/(name)
+    PUT /models/(mid)/tables/(name)
 
 #### Accepts
 
