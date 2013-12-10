@@ -12,6 +12,8 @@ Adds a new, empty model to a project.
 
 application/json
 
+The request body should contain model-type, name, description, and marking parameters.
+
 ### Responses
 
 #### Returns
