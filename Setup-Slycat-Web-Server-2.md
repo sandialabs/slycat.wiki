@@ -103,3 +103,5 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ python slycat-couchdb-setup.py
 
 * Set the Firefox and Chromium startup pages to https://localhost:8092
+
+* Import the Slycat root certificate into Firefox and Chromium as a trusted authority for identifying websites.
