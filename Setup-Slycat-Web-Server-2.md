@@ -104,4 +104,4 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 * Set the Firefox and Chromium startup pages to https://localhost:8092
 
-* Import the Slycat root certificate into Firefox and Chromium as a trusted authority for identifying websites.
+* Import the Slycat root certificate `slycat/web-server/root-ca.pem` into Firefox and Chromium as a trusted authority for identifying websites.
