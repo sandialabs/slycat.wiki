@@ -14,4 +14,4 @@ form/multipart
 
 ### See Also
 
-* [[PUT Table]]
+* [[PUT Model Table]]
