@@ -37,6 +37,7 @@
 * [[PUT Model Array Attribute]]
 * [[PUT Model Array]]
 * [[PUT Model Arrayset]]
+* [[PUT Model File]]
 * [[PUT Model Inputs]]
 * [[PUT Model Parameter]]
 * [[PUT Model Table]]
