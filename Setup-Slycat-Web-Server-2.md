@@ -93,6 +93,10 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ pip install pystache
 <!--        $ CFLAGS="-I/home/slycat/install/hdf5/include" LDFLAGS="-L/home/slycat/install/hdf5/lib" pip install h5py -->
         $ pip install h5py
+        $ pip install pyzmq
+        $ pip install Jinja2
+        $ pip install tornado
+        $ pip install matplotlib
 
 * Clone the Slycat repo into ~/src:
 
