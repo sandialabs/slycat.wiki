@@ -1,6 +1,6 @@
 ### Overview
 
-The Slycat *Timeseries Model* provides time series analysis based on clustering and comparative visualization of waveforms.  However, unlike [Creating a CCA Model](Create a CCA Model), Slycat doesn't have a browser interface for creating Timeseries models.  Instead, you'll use a Python-based *push script* to synthesize timeseries data and push it to the Slycat Web Server for computation.  This is just one example of how Slycat's [[RESTful API]] can be used to control Slycat programmatically from any language that supports HTTP networking.
+The Slycat *Timeseries Model* provides time series analysis based on clustering and comparative visualization of waveforms.  However, unlike [Creating a CCA Model](Create a CCA Model), Slycat doesn't have a browser interface for creating Timeseries models.  Instead, you'll use a Python-based *push script* to synthesize timeseries data and push it to the Slycat Web Server for computation.  This is just one example of how Slycat's [[RESTful API]] can be used to control Slycat programmatically, so you can transform and upload your data using any language that supports HTTP networking.
 
 ### Generate a Timeseries Model
 
