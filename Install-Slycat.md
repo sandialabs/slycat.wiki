@@ -34,9 +34,8 @@ The Slycat Virtual Machine doesn't change as often as Slycat itself, so the next
 
 ### Connect to Slycat with a Web Browser
 
-* Within the VM desktop, choose *Applications > Internet > Chromium* to start a web browser.
+* Within the VM desktop, choose *Applications > Internet > Chromium Web Browser* to start a web browser.
 * When the browser opens, its home page is already set to https://localhost:8092.
-* Disregard warnings about the server certificate, which is self-generated. 
 * When prompted for a username and password, enter _slycat_ for both.
 * The Slycat Projects page opens in the browser.
 
