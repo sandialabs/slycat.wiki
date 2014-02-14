@@ -49,4 +49,4 @@ application/json
 
 ### See Also
 
-* [[GET Model Array Chunk]]
+* [[GET Model Array Attribute Chunk]]
