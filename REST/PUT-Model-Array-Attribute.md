@@ -16,7 +16,7 @@ The request must contain a parameter "byteorder" with the endianness of the data
 
 #### Precondition
 
-The destination array must have already been initialized with [[PUT Model Arrayset Array]].
+The destination array must have already been initialized with [[PUT Model Array]].
 
 ### Examples
 
