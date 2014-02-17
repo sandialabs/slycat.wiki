@@ -49,4 +49,4 @@ application/json
 
 ### See Also
 
-* [[GET Model Array Metadata]]
+* [[GET Model Arrayset]]
