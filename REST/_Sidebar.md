@@ -14,6 +14,7 @@
 * [[GET Home]]
 * [[GET Model Array Attribute Chunk]]
 * [[GET Model Array Metadata]]
+* [[GET Model Arrayset]]
 * [[GET Model Arrayset Metadata]]
 * [[GET Model Design]]
 * [[GET Model File]]
