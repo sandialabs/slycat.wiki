@@ -12,7 +12,7 @@
 * [[DELETE Project]]
 * [[GET Bookmark]]
 * [[GET Home]]
-* [[GET Model Array Attribute Chunk]]
+* [[GET Model Array Attribute]]
 * [[GET Model Array Metadata]]
 * [[GET Model Arrayset]]
 * [[GET Model Arrayset Metadata]]
