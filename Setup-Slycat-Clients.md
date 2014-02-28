@@ -6,8 +6,8 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 You'll need to install the following with your system package manager:
 
-* Git
-* Python 2.7
+* git
+* python 2.7
 
 Further, you'll need the following Python modules, using either your system package manager or pip:
 
