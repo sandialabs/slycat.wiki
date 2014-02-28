@@ -1,6 +1,6 @@
 ### General
 
-Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how to setup a client to compute models and send results to an existing Slycat server.  
+Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how to setup a client to compute models and send results to an existing Slycat server.  If you need to setup a Slycat server, see [[Setup Slycat Server]] instead.
 
 ### As a regular system user:
 
