@@ -4,7 +4,7 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 ### As a regular system user:
 
-* Ensure you have Python 2.7.  I generally prefer to build it from source, installing it in ~/install/python:
+* Ensure you have Python 2.7.  I generally prefer to build it from source, installing it to ~/install/python:
 
         $ ./configure --prefix=/home/username/install/python --enable-shared
         $ make install
