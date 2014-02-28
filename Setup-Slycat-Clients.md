@@ -14,10 +14,7 @@ Further, you'll need the following Python modules, using either your system pack
 * requests
 * numpy
 
-
-
-
-
+### Storage
 * Install prerequisites using your package manager:
 
         git
