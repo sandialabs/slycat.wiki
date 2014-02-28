@@ -49,13 +49,3 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 * Add `export PYTHONPATH=~/src/slycat/packages:$PYTHONPATH` to ~/.bashrc
 
-* Configure the couchdb database for use with Slycat:
-
-        $ cd src/slycat/web-server
-        $ python slycat-couchdb-setup.py
-
-* Import the Slycat root certificate `slycat/web-server/root-ca.pem` into Firefox and Chromium as a trusted authority for identifying websites.
-
-* Add `export REQUESTS_CA_BUNDLE=/home/slycat/src/slycat/web-server/root-ca.pem` to ~/.bashrc, so push scripts don't have to use the --no-verify option.
-
-* Set the Firefox and Chromium startup pages to https://localhost:8092
