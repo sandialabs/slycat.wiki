@@ -13,6 +13,8 @@ Further, you'll need the following Python modules, using either your system pack
 
 * requests
 * numpy
+* futures
+* h5py
 
 ### Storage
 * Install prerequisites using your package manager:
