@@ -19,9 +19,12 @@ Further, you'll need the following Python modules, using either your system pack
 * pyzmq
 * scipy
 
-Next, clone the Slycat repo into ~/src:
+### Setup Slycat Clients
 
+Clone the Slycat repo:
+
+        $ cd
         $ git clone https://github.com/sandialabs/slycat.git
 
-Add `export PYTHONPATH=~/src/slycat/packages:$PYTHONPATH` to ~/.bashrc
+Add `export PYTHONPATH=~/slycat/packages:$PYTHONPATH` to ~/.bashrc so client scripts can access the Slycat client library.
 
