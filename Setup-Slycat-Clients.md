@@ -14,12 +14,6 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         blas-devel
         lapack-devel
         hdf5-devel
-#        openldap-devel 
-#        readline-devel 
-#        tk-devel
-#        gcc-c++
-#        libpng-devel
-#        chromium
 
 ### As a regular system user:
 
