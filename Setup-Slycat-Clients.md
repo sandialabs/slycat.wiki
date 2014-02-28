@@ -16,7 +16,8 @@ Further, you'll need the following Python modules, using either your system pack
 * futures
 * h5py
 * ipython
-
+* pyzmq
+* scipy
 
 Next, clone the Slycat repo into ~/src:
 
