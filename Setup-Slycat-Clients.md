@@ -2,7 +2,21 @@
 
 Note: If you're new to Slycat and are here give it a try, please see [[Install Slycat]] instead.  The following outlines how to setup a client to compute models and send results to an existing Slycat web server.  If you don't already have a web server, you probably want to start with [[Setup Slycat Web Server]].
 
-### As user root:
+### Prerequisites
+
+You'll need to install the following with your system package manager:
+
+* Git
+* Python 2.7
+
+Further, you'll need the following Python modules, using either your system package manager or pip:
+
+* requests
+* numpy
+
+
+
+
 
 * Install prerequisites using your package manager:
 
@@ -37,8 +51,6 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 * Install Python prerequisites:
 
         $ pip install pyopenssl
-        $ pip install requests
-        $ pip install numpy
         $ pip install scipy
         $ pip install futures
         $ pip install ipython
