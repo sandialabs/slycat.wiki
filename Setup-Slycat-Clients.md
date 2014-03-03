@@ -13,12 +13,11 @@ You'll need to install the following with your system package manager:
 
 Further, you'll need the following Python modules, installed using either your system package manager or pip:
 
-* requests
-* numpy
-* futures
 * h5py
 * ipython
+* numpy
 * pyzmq
+* requests
 * scipy
 
 ### Installation
