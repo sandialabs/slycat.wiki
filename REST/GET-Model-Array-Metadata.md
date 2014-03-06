@@ -10,7 +10,7 @@ The metadata for an array includes the name, type, and half-open range of coordi
 
 #### Syntax
 
-    GET /models/(mid)/array-sets/(aid)/array/(array)/metadata
+    GET /models/(mid)/array-sets/(aid)/arrays/(array)/metadata
 
 ### Responses
 
