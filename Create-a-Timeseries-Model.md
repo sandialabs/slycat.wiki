@@ -1,13 +1,26 @@
 ### Overview
 
-The Slycat *Timeseries Model* provides time series analysis based on clustering and comparative visualization of waveforms.  However, unlike [Creating a CCA Model](Create a CCA Model), Slycat doesn't have a browser interface for creating Timeseries models.  Instead, you'll use a Python-based *push script* to synthesize timeseries data and push it to the Slycat Web Server for computation.  This is just one example of how Slycat's [[RESTful API]] can be used to control Slycat programmatically, so you can transform and upload your data using any language that supports HTTP networking.
+The Slycat *Timeseries Model* provides time series analysis based on clustering and comparative visualization of waveforms.  However, unlike [Creating a CCA Model](Create a CCA Model), you can't upload data for a Timeseries model using your web browser.  Instead, you'll use one Python script to synthesize some time series data in a format suitable for use with Slycat, and a second script to compute the model and push it to the Slycat Web Server.  This will demonstrate how Slycat's [[RESTful API]] can be used to control Slycat programmatically, so you can transform and upload your data using any language that supports HTTP networking.
 
-### Generate a Timeseries Model
+### Generate Timeseries Data
 
 * Within the Slycat Virtual Machine, use *Applications > System Tools > Terminal* to open a new shell.
 * Switch to the Slycat source code directory containing sample client scripts:
 
         $ cd src/slycat/web-client
+
+* The script for synthesizing data is designed to run in parallel, so start some parallel worker processes in the background:
+
+        $ ipcluster start --daemonize
+
+* Synthesize some time series data, organized for use with Slycat:
+
+        $ python slycat-generate-hdf5-timeseries.py mydata
+
+* The script creates a _mydata_ directory and populates it with a set of random input variables and ten output time series, each containing two variables (additional command line parameters are available to synthesize data of arbitrary size).
+
+### Generate a Timeseries Model
+
 
 * Run the slycat-demo-timeseries.py script, entering the password "slycat" when prompted, which synthesizes a collection of time series and uploads them to the Slycat Web Server, computing a new timeseries model:
 
