@@ -40,6 +40,7 @@ In Slycat, we perform an analysis by ingesting data and creating a *model*.  One
 * Click variable names in the CCA table or the raw data table to color code observations with that variable.
 * Hover over columns in the CCA table and the raw data table to reveal sorting widgets.
 * Click observations in the scatterplot to highlight the corresponding entry in the raw data table.
+* Click and drag in the scatterplot to rubber-band-select multiple observations.
 * Click rows or shift-click ranges of rows in the raw data table to highlight corresponding observations in the scatterplot.
 
 ### Next Steps
