@@ -1,6 +1,6 @@
 ### Overview
 
-As a convenience for users, we provide the Slycat Virtual Machine, a complete virtual machine image that has Slycat and all its dependencies preinstalled.  Using the Slycat VM, you can quickly begin exploring Slycat, try some tutorials, and run modest-size analyses on your own data.  Eventually you might want to [[Setup Slycat Web Server]] on your own hardware to perform large-scale analyses.
+As a convenience, we provide the Slycat Virtual Machine, a complete virtual machine image that has Slycat and all its dependencies preinstalled.  Using the Slycat VM, you can quickly begin exploring Slycat, try some tutorials, and run modest-size analyses on your own data.  Eventually you might want to [[Setup Slycat Web Server]] on your own hardware to perform large-scale analyses.
 
 ### Install the Virtual Machine
 
@@ -9,7 +9,7 @@ You will need to install a hypervisor on the host where you plan to run the Slyc
 * Download the [Slycat VM image](http://sourceforge.net/projects/slycat/files/virtual-machines/slycatvm-20140131.ova/download).
 * Start VirtualBox.
 * Choose *File > Import Appliance* and select the Slycat VM image you downloaded. 
-* When prompted for "Appliance Settings", you may modify the default settings to more closely reflect your hardware capabilities.  In particular, you may want to adjust the number of CPUs and the amount of RAM assigned to the VM.
+* When prompted for "Appliance Settings", you may want to adjust the number of CPUs and the amount of RAM assigned to the VM, to match your hardware.
 * Once you are satisfied with the settings, click the *Import* button.
 * After the import is finished, a new "Slycat Virtual Machine" entry appears in VirtualBox Manager.
 
