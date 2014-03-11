@@ -19,28 +19,24 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
 
 * The script creates a _mydata_ directory and populates it with a set of random input variables and ten output time series, each containing two variables (additional command line parameters are available to synthesize data of arbitrary size).
 
-### Generate a Timeseries Model
+### Compute a Timeseries Model
 
+* Now that you have some sample data, run _slycat-hdf5-to-timeseries-model.py_, entering the password "slycat" when prompted (this script also runs in parallel, using the workers you started previously):
 
-* Run the slycat-demo-timeseries.py script, entering the password "slycat" when prompted, which synthesizes a collection of time series and uploads them to the Slycat Web Server, computing a new timeseries model:
-
-        $ python slycat-demo-timeseries-model.py
+        $ python slycat-hdf5-to-timeseries-model.py mydata
         slycat password: 
-        INFO - Uploading timeseries 0.
-        INFO - Uploading times.
-        INFO - Uploading variable 0.
-        INFO - Uploading variable 1.
-        INFO - Uploading timeseries 1.
+        INFO - Storing clustering parameters.
+        INFO - Storing input table attribute 0
+        INFO - Storing input table attribute 1
+        INFO - Storing input table attribute 2
         ...
-        INFO - Your new model will be at https://localhost:8092/models/... when complete.
-
-* Note that the push script has generated two output variables of ten timeseries each.
+        INFO - Your new model is located at https://localhost:8092/models/...
 
 ### View a Timeseries Model
 
 * Point your web browser to the Slycat home page at https://localhost:8092 again.  Wait for the model icon in the *Worker Pane* to switch to a green check, if it hasn't already.
-* Note that the push script created a new project, "Demo Timeseries Project".  Click on the project's name, and the browser opens the project page.
-* In the project page, note that there is a new model entry named "Demo Timeseries Model".  Click on on the model's name, and the browser opens the timeseries page.
+* Note that the push script created a new project, "HDF5-Timeseries".  Click on the project's name, and the browser opens the project page.
+* In the project page, note that there is a new model entry named "my data".  Click on on the model's name, and the browser opens the timeseries page.
 * At the top of the page there is a list of output variables.
 * At page left is a hierarchical clustering of the output variable timeseries, displayed as a dendrogram.
 * At page right the raw output timeseries are plotted.
@@ -56,4 +52,4 @@ The Slycat *Timeseries Model* provides time series analysis based on clustering 
 
 ### Next Steps
 
-Now that you've created a CCA Model with the web interface and used a push script to generate a Timeseries Model, you can try performing your own custom analysis using [Slycat Analysis](Use Slycat Analysis).
+Now that you've created a CCA Model with the web interface and used a script to generate a Timeseries Model, you can try performing your own custom analysis using [Slycat Analysis](Use Slycat Analysis).
