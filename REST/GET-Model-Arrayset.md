@@ -8,7 +8,7 @@ The request returns array attributes as a contiguous collection of bytes, in lit
 
 #### Syntax
 
-The request must accept application/octet-stream as the result content-type, and must specify either `byteorder=little` or `byteorder=big`.  The request may specify the range of arrays to be returned using Python slicing syntax: `arrays=begin:end:step`.  As with Python, any of begin, end, and step may be omitted, defaulting to the first element of the array, the last element of the array, and `1` respectively.  Indices may be negative, in which case they count backwards from the end of the array.  If the arrays parameter isn't specified, all arrays will be returned.
+The request must accept application/octet-stream as the result content-type, and must specify either `byteorder=little` or `byteorder=big`.  The request may specify the range of arrays to be returned using Python slicing syntax: `arrays=begin:end:step`.  As with Python, any of begin, end, and step may be omitted, defaulting to the first array in the arrayset, the last array in the arrayset, and `1` respectively.  Indices may be negative, in which case they count backwards from the end of the array.  If the arrays parameter isn't specified, all arrays will be returned.
 
     GET /models/(mid)/array-sets/(aid)?byteorder=...&arrays=...
 
