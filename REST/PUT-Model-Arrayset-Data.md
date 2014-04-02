@@ -12,7 +12,9 @@ Upload data to be stored as arrayset array attributes.  The request may contain 
 
 multipart/form-data
 
-The request may contain an optional parameter "array" that specifies which array(s) will receive data.  The array parameter shall be a comma-separated list of zero-based array slices using Python syntax, `begin:end:step`.  As with Python, a single integer is interpreted as a single array index and empty strings for "begin", "end", and "step" are interpreted as "0", "one past the end of the arrayset", and "1" respectively.  If the "array" parameter isn't specified, it is assumed to be "::1", i.e. "every array in the arraset".
+The request may contain an optional parameter "array" that specifies which array(s) will receive data.  The array parameter shall be a comma-separated list of zero-based array slices using Python syntax `begin:end:step`.  As with Python, a single integer is interpreted as a single array index and empty strings for "begin", "end", and "step" are interpreted as "0", "number of arrays plus one", and "1" respectively.  If the "array" parameter isn't specified, it defaults to "::", i.e. "every array in the arrayset".
+
+The request may contain an optional parameter "attribute" that specifies which attribute(s) of each array will receive data.  The attribute parameter shall be a comma-separated list of zero-based attribute slices using Python syntax `begin:end:step`.  As with Python, a single integer is interpreted as a single attribute index and empty strings for "begin", "end", and "step" are interpreted as "0", "number of attributes plus one", and "1" respectively.  If the "attribute" parameter isn't specified, it defaults to "::", i.e. "every attribute in the target array".
 
 The request must contain a parameter "byteorder" with the endianness of the data, a parameter "ranges" containing the extents of the uploaded hypercube, and a file parameter "data" containing the array data in "C" (last coordinate varies fastest) order with the given endianness.
 
