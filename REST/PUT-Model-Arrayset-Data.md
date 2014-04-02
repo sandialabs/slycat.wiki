@@ -16,7 +16,11 @@ The request may contain an optional parameter "array" that specifies which array
 
 The request may contain an optional parameter "attribute" that specifies which attribute(s) of each array will receive data.  The attribute parameter shall be a comma-separated list of zero-based attribute slices using Python syntax `begin:end:step`.  As with Python, a single integer is interpreted as a single attribute index and empty strings for "begin", "end", and "step" are interpreted as "0", "number of attributes plus one", and "1" respectively.  If the "attribute" parameter isn't specified, it defaults to "::", i.e. "every attribute in the target array".
 
-The request must contain a parameter "byteorder" with the endianness of the data, a parameter "ranges" containing the extents of the uploaded hypercube, and a file parameter "data" containing the array data in "C" (last coordinate varies fastest) order with the given endianness.
+The request may contain an optional parameter "hyperslice" that specifies which range of elements within each array attribute will receive data.  The hyperslice parameter shall be a comma separated list of half-open ranges, delimited with colons.  If the hyperslice parameter isn't specified, the request is assumed to set every value in the target attributes.
+
+The request may optionally contain a parameter "byteorder" that specifies that the request data is binary data with the given endianness.  The byteorder parameter must be either "little" or "big".  If the byteorder parameter isn't specified, the request data must be JSON-encoded arrays (arrays-of-arrays for multi-dimensional arrays).  Note that the byteorder parameter can only be used if every target attribute of every array has a numeric type.
+
+The request must contain a parameter "data" that contains the data to be stored in array attributes.
 
 #### Precondition
 
