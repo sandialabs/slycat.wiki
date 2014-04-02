@@ -1,12 +1,12 @@
 ### Description
 
-Upload a hypercube (slice) of data to be stored as an array attribute.
+Upload data to be stored as arrayset array attributes.
 
 ### Requests
 
 #### Syntax
 
-    PUT /models/(mid)/array-sets/(name)/arrays/(array)/attributes/(attribute)
+    PUT /models/(mid)/array-sets/(name)/data
 
 #### Accepts
 
