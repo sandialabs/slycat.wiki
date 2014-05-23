@@ -7,7 +7,6 @@
 * [[Install Slycat]]
 * [[Create a CCA Model]]
 * [[Create a Timeseries Model]]
-* [[Use Slycat Analysis]]
 
 **Advanced Users**
 
