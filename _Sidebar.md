@@ -12,5 +12,4 @@
 
 * [[Setup Slycat Clients]]
 * [[Setup Slycat Web Server]]
-* [[Slycat Analysis Plugins]]
 * [[RESTful API]]
