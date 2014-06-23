@@ -76,7 +76,6 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ pip install scipy
         $ pip install python-ldap
         $ pip install nose
-        $ pip install futures
         $ pip install ipython
         $ pip install pystache
         $ pip install h5py
