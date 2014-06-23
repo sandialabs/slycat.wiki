@@ -48,22 +48,11 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
 
 ### As user "slycat":
 
-<!--
-* Build hdf5 1.8.12 from source with threadsafe support enabled, installing it in ~/install/hdf5:
-
-        $ ./configure --prefix=/home/slycat/install/hdf5 --enable-threadsafe --with-pthread=/usr
-        $ make install
--->
-
 * Build Python 2.7 from source, installing it in ~/install/python:
 
         $ ./configure --prefix=/home/slycat/install/python --enable-shared
         $ make install
 
-<!--
-* Add `export PATH=~/install/hdf5/bin:~/install/python/bin:$PATH` to ~/.bashrc
-* Add `export LD_LIBRARY_PATH=~/install/hdf5/lib:~/install/python/lib:$LD_LIBRARY_PATH` to ~/.bashrc
--->
 * Add `export PATH=~/install/python/bin:$PATH` to ~/.bashrc
 * Add `export LD_LIBRARY_PATH=~/install/python/lib:$LD_LIBRARY_PATH` to ~/.bashrc
 * Verify that the above environment takes effect in your shell before proceeding.
@@ -86,12 +75,10 @@ Note: If you're new to Slycat and are here give it a try, please see [[Install S
         $ pip install numpy
         $ pip install scipy
         $ pip install python-ldap
-        $ pip install Pyro4
         $ pip install nose
         $ pip install futures
         $ pip install ipython
         $ pip install pystache
-<!--        $ CFLAGS="-I/home/slycat/install/hdf5/include" LDFLAGS="-L/home/slycat/install/hdf5/lib" pip install h5py -->
         $ pip install h5py
         $ pip install pyzmq
         $ pip install Jinja2
