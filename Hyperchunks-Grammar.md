@@ -1,9 +1,11 @@
     hyperchunks :== hyperchunk (semicolon hyperchunk)*
     hyperchunk :== arrays [slash attributes [slash hyperslices]]
     arrays :== slice (pipe slice)*
-    attributes :== slice (pipe slice)*
+    attributes :== slice_or_expression (pipe slice_or_expression)*
     hyperslices :== hyperslice (pipe hyperslice)*
     hyperslice :== slice (comma slice)*
+    slice_or_expression :== slice | expression
+    expression :==  
     slice :== ellipsis | range | integer
     range :== optional_integer colon optional_integer [colon optional_integer]
     optional_integer :== integer | empty
