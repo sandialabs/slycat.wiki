@@ -5,5 +5,5 @@
     hyperslices :== hyperslice (pipe hyperslice)*
     hyperslice :== slice (comma slice)*
     slice :== ellipsis | range | integer
-    range :== optint colon optint [colon optint]
-    optint :== integer | empty
+    range :== optional_integer colon optional_integer [colon optional_integer]
+    optional_integer :== integer | empty
