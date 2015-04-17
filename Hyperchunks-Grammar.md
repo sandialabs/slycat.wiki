@@ -5,7 +5,8 @@
     hyperslices :== hyperslice (pipe hyperslice)*
     hyperslice :== slice (comma slice)*
     slice_or_expression :== slice | expression
-    expression :==  
+    expression :== comparison_operator
+    comparison_operator :== "<" | ">" | "==" | ">=" | "<=" | "<>" | "!=" | "is" ["not"] | ["not"] "in"
     slice :== ellipsis | range | integer
     range :== optional_integer colon optional_integer [colon optional_integer]
     optional_integer :== integer | empty
