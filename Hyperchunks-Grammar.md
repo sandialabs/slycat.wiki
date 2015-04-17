@@ -5,7 +5,8 @@
     hyperslices :== hyperslice (pipe hyperslice)*
     hyperslice :== slice (comma slice)*
     slice_or_expression :== slice | expression
-    expression :== and_expression ["or" and_expression]
+    expression :== or_expression
+    or_expression :== and_expression ["or" and_expression]
     and_expression :== comparison ["and" comparison]
     comparison :== identifier comparison_operator float
     comparison_operator :== "<" | ">" | "==" | ">=" | "<=" | "<>" | "!=" | "is" ["not"] | ["not"] "in"
