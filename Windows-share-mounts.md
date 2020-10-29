@@ -26,8 +26,7 @@
 
 
 ##### 1.1 User Characteristics  
-*A typical Slycat user has a scientific background with minimal knowledge of how to use the unix operating system. Slycat users tend to be working within a windows environment and are expect to either be using chrome or Firefox within this windows environment. Due to user's general emersion in the windows environment they are used to using windows shares and network drive to collaborate and store large data sets  *
-*Provide here the characteristics of a typical user of the system (target audience). List any technical background or expected prior experience.*  
+*A typical Slycat user has a scientific background with minimal knowledge of how to use the unix operating system. Slycat users tend to be working within a windows environment and are expect to either be using chrome or Firefox within this windows environment. Due to user's general emersion in the windows environment they are used to using windows shares and network drives to collaborate and store large data sets*
 
 ##### 1.2 System's Functionality  
 *Provide here an overview of the system and what the overall intention of the system is.* 
