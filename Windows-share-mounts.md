@@ -38,8 +38,8 @@
 
 
 ##### 2.1 Functional Requirements (what)
-*List here the functional requirements of the system. Functional requirements are requirements that specify __what__ the system should do and can be thought of as 'the system must do <requirement\>'. Implementation details for each requirement should be addressed in the system design document. An example of a functional requirement would be 'the system utilizes Java version...' This list can become quite extensive and for best practice each requirement should be issued its own unique name, number, and be accompanied by a description.*
+*The system must be able to load a windows network drives for browsing, The system must be able to download files from a windows network drive*
 
 #####2.2 Non-Functional Requirements (how)
-*List here the non-functional requirements of the system. Non-Functional requirements are requirements that specify __how__ the system should act and can be thought of as 'the system shall be <requirement\>'. An example of a non-functional requirement would be 'the system input should be able to handle any file smaller than...'*
+*The system shall be able to mount a windows network drive onto the serve as the users for browsing and downloading files*
 
