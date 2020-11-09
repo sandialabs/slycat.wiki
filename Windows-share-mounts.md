@@ -34,8 +34,8 @@
 
 
 ##### 2.1 Functional Requirements (what)
-*The system must be able to load a windows network drive for browsing, The system must be able to download files from a windows network drive.*
+*The must be able to mount a windows network drive onto the server as the "user" for browsing and downloading files. The system must be able to download files from a windows network drive.*
 
 ##### 2.2 Non-Functional Requirements (how)
-*The system shall be able to mount a windows network drive onto the server as the users for browsing and downloading files. Slycat will keep track of user session to manage authentication and drive mounting*
+* Slycat will keep track of user session to manage authentication and drive mounting in couchdb. Slycat shall use the *
 
