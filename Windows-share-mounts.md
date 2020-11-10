@@ -49,5 +49,5 @@
 *Slycat server must be able to mount a windows network drive onto the server as the "user" for browsing and downloading files. The system must be able to provide the user a way to interact from the ui with their mounted drive.*
 
 ##### 2.2 Non-Functional Requirements (how)
-* A connection will be created to the network drive from the slycat server given a username and password. Slycat will keep track of user session to manage authentication and drive mounting in couchdb. Slycat shall use the connection and the stored session to mount the network drive for browsing and file transfer to the slycat sever. *
+*A connection will be created to the network drive from the slycat server given a username and password. Slycat will keep track of user session to manage authentication and drive mounting in couchdb. Slycat shall use the connection and the stored session to mount the network drive for browsing and file transfer to the slycat sever.*
 
