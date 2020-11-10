@@ -51,3 +51,5 @@
 ##### 2.2 Non-Functional Requirements (how)
 *A connection will be created to the network drive from the slycat server given a username and password. Slycat will keep track of a user session to manage authentication and drive mounting in couchdb. Slycat shall use the connection and the stored session to mount the network drive for browsing and file transfer to the slycat sever. The server will have an API for communicating with couchdb as well as interacting with and browsing the remote drive. The client will have a UI react module for using the backend API for a user to browse files and navigate folders. The client module will be stand alone and will require no dependency injection into the module. The client module will take a function to return a selected file path too.*
 
+### 3. diagrams 
+
