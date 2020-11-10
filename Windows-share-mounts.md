@@ -13,7 +13,18 @@
 #### Use Case Descriptions
 *As a user I want to be able to interactively access media files in Parameter Space models from a windows network drive*
 
+## Use windows share drive as mounted drive on the server
 
+#### Use Case Descriptions
+*As a developer I want to have a session mechanism for creating and removing network drives*
+
+## API for Browsing windows share drives
+
+#### Use Case Descriptions
+*As a developer I want to be able to use a server api to browse a mounted network drive
+
+#### Use Case Descriptions
+*As a developer I want a modular ui component for browsing windows network drives
 
 # Requirements Document
 
@@ -34,8 +45,8 @@
 
 
 ##### 2.1 Functional Requirements (what)
-*The must be able to mount a windows network drive onto the server as the "user" for browsing and downloading files. The system must be able to download files from a windows network drive.*
+*Slycat server must be able to mount a windows network drive onto the server as the "user" for browsing and downloading files. The system must be able to provide the user a way to interact from the ui with their mounted drive.*
 
 ##### 2.2 Non-Functional Requirements (how)
-* Slycat will keep track of user session to manage authentication and drive mounting in couchdb. Slycat shall use the *
+* A connection will be created to the network drive from the slycat server given a username and password. Slycat will keep track of user session to manage authentication and drive mounting in couchdb. Slycat shall use the connection and the stored session to mount the network drive for browsing and file transfer to the slycat sever. *
 
